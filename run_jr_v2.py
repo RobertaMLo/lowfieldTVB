@@ -131,17 +131,24 @@ def _quiet_tvb():
     for name in ("tvb", "tvb.simulator", "tvb.simulator.integrators", "tvb.simulator.simulator"):
         logging.getLogger(name).setLevel(logging.ERROR)
 
-def simulate_wb(G, lp, mu, nsig_y4, seed, sim_s, dt, speed):
-    """Same set-up as run_grid_JR.simulate, with mu, dt, speed and duration as parameters."""
+def jr_params(lp, k=1.0):
+    """JansenRit rate constants and gains: lp -> tau_e, tau_i (Amato mapping), then time-scaling by k:
+    a -> k a, b -> k b, A -> k A, B -> k B (A/a and B/b constant). For the isolated node this is an exact
+    rescaling of time, z(t) = y(k t): frequencies x k, same fixed points and same bifurcation in mu."""
+    from tvb.simulator.models import JansenRit
+    tau_e, tau_i = rg.tau_from_lp(lp)
+    A0, B0 = float(JansenRit.A.default[0]), float(JansenRit.B.default[0])
+    return dict(a=np.array([k / tau_e]), b=np.array([k / tau_i]), A=np.array([k * A0]), B=np.array([k * B0]))
+
+def simulate_wb(G, lp, mu, nsig_y4, seed, sim_s, dt, speed, k=1.0):
+    """Same set-up as run_grid_JR.simulate, with mu, dt, speed, duration and time-scaling k as parameters."""
     from tvb.simulator.lab import models, connectivity, coupling, integrators, noise, monitors, simulator
     _quiet_tvb()
     W, L, labels, centres = rg.load_conn_zip(CONN)
     con = connectivity.Connectivity(weights=W, tract_lengths=L, region_labels=labels,
                                     centres=centres, speed=np.array([speed]))
     con.configure()
-    tau_e, tau_i = rg.tau_from_lp(lp)
-    mod = models.JansenRit(a=np.array([1.0 / tau_e]), b=np.array([1.0 / tau_i]),
-                           mu=np.array([mu]), v0=np.array([rg.V0]))
+    mod = models.JansenRit(mu=np.array([mu]), v0=np.array([rg.V0]), **jr_params(lp, k))
     nsig = np.zeros(6); nsig[4] = nsig_y4
     integ = integrators.HeunStochastic(dt=dt, noise=noise.Additive(nsig=nsig, noise_seed=int(seed)))
     sim = simulator.Simulator(model=mod, connectivity=con, coupling=coupling.SigmoidalJansenRit(a=np.array([G])),
@@ -153,7 +160,7 @@ def simulate_wb(G, lp, mu, nsig_y4, seed, sim_s, dt, speed):
     y = x[:, 1, :, 0] - x[:, 2, :, 0]
     return y[int(rg.TRANS_S * FS):]
 
-def simulate_node(lp, mu, ic, dt, T_s=20.0):
+def simulate_node(lp, mu, ic, dt, T_s=20.0, k=1.0):
     """Isolated node (1 region, weight 0, length 0), HeunDeterministic, no noise.
     ic=0: TVB default random initial conditions (numpy seed 42); ic=1: small perturbation (1e-3) of the zero state."""
     from tvb.simulator.lab import models, connectivity, coupling, integrators, monitors, simulator
@@ -162,9 +169,7 @@ def simulate_node(lp, mu, ic, dt, T_s=20.0):
                                     region_labels=np.array(["node"]), centres=np.zeros((1, 3)),
                                     speed=np.array([3.0]))
     con.configure()
-    tau_e, tau_i = rg.tau_from_lp(lp)
-    mod = models.JansenRit(a=np.array([1.0 / tau_e]), b=np.array([1.0 / tau_i]),
-                           mu=np.array([mu]), v0=np.array([rg.V0]))
+    mod = models.JansenRit(mu=np.array([mu]), v0=np.array([rg.V0]), **jr_params(lp, k))
     np.random.seed(42)
     init = None
     if ic == 1:
@@ -229,10 +234,15 @@ def node_metrics(y):
 # ------------------------------------------------------------------ jobs
 def wb_key(j):
     return (f"G{j['G']:g}_lp{j['lp']:g}_mu{j['mu']:.4f}_nx{j['noise_mult']:g}_s{j['seed']}"
-            f"_T{j['sim_s']:g}_dt{j['dt']:g}_v{j['speed']:g}")
+            f"_T{j['sim_s']:g}_dt{j['dt']:g}_v{j['speed']:g}" + _ksuf(j))
+
+def _ksuf(j):
+    """k = 1 (default) leaves the point keys unchanged, so the existing caches stay valid."""
+    k = float(j.get("k", 1.0))
+    return "" if k == 1.0 else f"_k{k:g}"
 
 def node_key(j):
-    return f"node_lp{j['lp']:g}_mu{j['mu']:.4f}_ic{j['ic']}_dt{j['dt']:g}"
+    return f"node_lp{j['lp']:g}_mu{j['mu']:.4f}_ic{j['ic']}_dt{j['dt']:g}" + _ksuf(j)
 
 def job_paths(j):
     key = wb_key(j) if j["kind"] == "wb" else node_key(j)
@@ -266,14 +276,15 @@ def worker(j):
         params = {k: v for k, v in j.items() if k not in ("dir", "out")}
         if j["kind"] == "wb":
             if j["out"] not in _EMP: _EMP[j["out"]] = load_empirical(j["out"])
-            y = simulate_wb(j["G"], j["lp"], j["mu"], j["noise_mult"] * NSIG_REF, j["seed"], j["sim_s"], j["dt"], j["speed"])
+            y = simulate_wb(j["G"], j["lp"], j["mu"], j["noise_mult"] * NSIG_REF, j["seed"], j["sim_s"], j["dt"], j["speed"],
+                            k=float(j.get("k", 1.0)))
             yc = y[:, CTX]
             wall = time.time() - t0
             np.save(fnpy, yc.astype(np.float32))
             row = dict(params, nsig_y4=j["noise_mult"] * NSIG_REF, sim_wall_s=round(wall, 1))
             row.update(evaluate_wb(yc, _EMP[j["out"]], j["sim_s"]))
         else:
-            y = simulate_node(j["lp"], j["mu"], j["ic"], j["dt"], j["T_s"])
+            y = simulate_node(j["lp"], j["mu"], j["ic"], j["dt"], j["T_s"], k=float(j.get("k", 1.0)))
             y = y[-int(j["T_an"] * FS):]
             np.save(fnpy, y.astype(np.float32))
             row = dict(params, sim_wall_s=round(time.time() - t0, 1), status="ok")
