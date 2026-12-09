@@ -1,0 +1,5 @@
+2026-12-09 16:05:15 [+0m00s] ===== PASSO 5 — controllo dt a k=3: G=10 lp=0.3 mu=0.1762 rumore 3×, 3 mm/ms, seed 1, 45 s, dt [0.1, 0.05]
+2026-12-09 16:05:15 [+0m00s] [passo 5 dt] 2 simulazioni: 0 già fatte (saltate), 2 da simulare, 0 da ricalcolare (metriche nuove), 2 processi
+2026-12-09 16:09:37 [+4m22s] [passo 5 dt] sim 1/2 (tot 1/2) | trascorso 4m22s | restante ~4m18s | G=10 lp=0.3 mu=0.1762 noise=3x seed=1 dt=0.1 wall=257.6s status=ok obj_fc_asym=9.87 obj_fc_sym=10.47 obj_spec=21.14 r_asym=0.012 r_sym=-0.006 CoG=11.59
+2026-12-09 16:13:01 [+7m46s] [passo 5 dt] sim 2/2 (tot 2/2) | trascorso 7m46s | restante ~0m00s | G=10 lp=0.3 mu=0.1762 noise=3x seed=1 dt=0.05 wall=461.6s status=ok obj_fc_asym=9.79 obj_fc_sym=10.38 obj_spec=21.42 r_asym=-0.001 r_sym=-0.018 CoG=11.63
+2026-12-09 16:13:01 [+7m46s] DECISIONE passo 5 dt: |ΔCoG|=0.046 Hz, |Δpsd_rmse|=0.005, |Δr_fc|=0.013 -> dt = 0.1 ms (scritto in config.json)
