@@ -235,14 +235,13 @@ def analyze_populations_with_averaged_psd_bands(signals, fs, window_length, nove
             psd = psd/np.max(psd)
 
         # for each region compute the auc
-        auc_counts = compute_auc_and_significant_counts(freqs, psd, bands, threshold_ratio)
+        # auc_counts = compute_auc_and_significant_counts(freqs, psd, bands, threshold_ratio)
 
         # for each region compute the dominant frequency -- consder to replace with find_peaks
-        dominant_freqs = find_dominant_frequency(freqs, psd, bands)
+        # dominant_freqs = find_dominant_frequency(freqs, psd, bands)
 
 
-        auc_counts_all.append(auc_counts)
-        dominant_freqs_all.append(dominant_freqs)
+        #auc_counts_all.append(auc_counts)#dominant_freqs_all.append(dominant_freqs)
         psd_all.append(psd)
 
         #print('\n')
@@ -269,10 +268,10 @@ def analyze_populations_with_averaged_psd_bands(signals, fs, window_length, nove
         dominant_psd_peak = band_psd_mean[max_idx]
 
         band_psd_dict[band] = {
-
-            'dominant_freq': dominant_freq,
-            'dominant_psd': dominant_psd_peak
-        }
+		'dominant_freq': dominant_freq,
+    		'dominant_psd':  dominant_psd_peak,
+    		'band_power':    float(np.sum(band_psd_mean))
+	}
 
     return freqs, psd_all, auc_counts_all, dominant_freqs_all, band_psd_dict
 

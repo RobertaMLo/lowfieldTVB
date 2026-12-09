@@ -14,9 +14,9 @@ from utils_mypsd import *
 ## ---------------------------------------------------------------------------------------------------------------------
 ## ------------------------------------- PARAMS SET-UP -----------------------------------------------------------------
 ## ---------------------------------------------------------------------------------------------------------------------
-
+root_path = '/g100_work/try26_marchett/lowfieldTVB' 
 ## create some output folder
-out_dir = './test_output_optim'
+out_dir = root_path + '/test_output_optim'
 out_dir_img = out_dir + '/img'
 out_dir_data  = out_dir + '/data'
 
@@ -29,13 +29,14 @@ os.makedirs(out_dir_data, exist_ok=True)
 #pathSC = '/home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/Connectome/SC_AVG_30.zip'
 #pathSC = '/home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/Connectome/Conn_dirCRBL_3T.zip'
 
-pathSC = '/home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/Connectome/SC_dir_hyper.zip'
+#pathSC = root_path+'/LOWFIELD_TVB/HC01/Connectome/SC_dir_hyper.zip'
+path_SC = 'SC_dir_hyper.zip'
 
-regions_name = np.loadtxt('/home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/regions_labels.txt', dtype=str)
+regions_name = np.loadtxt(root_path+'/LOWFIELD_TVB/HC01/regions_labels.txt', dtype=str)
 
 
 ## EEG
-data= '/home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/EEG/HC01_WB.txt'
+data= root_path+ '/LOWFIELD_TVB/HC01/EEG/HC01_WB.txt'
 EEG_exp_full = np.loadtxt(data, dtype=float, delimiter=' ') #time x regions
 exp_eeg = EEG_exp_full[30000:50000,:]
 
@@ -69,7 +70,8 @@ mod = models.JansenRit(v0=v0)
 
 ## integration from amato
 sigma = np.zeros(6)
-sigma[4] = mod.a * mod.A * (.320 - .120) * 50e-7
+#sigma[4] = mod.a * mod.A * (.320 - .120) * 50e-7
+sigma[4] = 0.1 * 3.25 * (.320 - .120) * 50e-7 #to be runned on CINECA, otherwise error seting array with sequence
 hiss = noise.Additive(nsig=sigma)
 heunint = integrators.HeunStochastic(dt=dt, noise=hiss)
 
@@ -135,11 +137,11 @@ class TVBOptimizationProblem(Problem, ABC):
         a = 1.0 / tau_e
         b = 1.0 / tau_i
 
-        #mod = models.JansenRit(mu=np.array(0.9), v0=np.array(6.0),
-        #                       a=np.array([a]), b=np.array([b]))
-        
-        mod = models.JansenRit(v0=np.array(6.0),
+       	mod = models.JansenRit(mu=np.array(0.9), v0=np.array(6.0),
                                a=np.array([a]), b=np.array([b]))
+        
+        #mod = models.JansenRit(v0=np.array(6.0),
+        #                       a=np.array([a]), b=np.array([b]))
         
         G = np.array(global_coupling)
 
@@ -148,7 +150,6 @@ class TVBOptimizationProblem(Problem, ABC):
             model=mod,
             connectivity=self.con,
             coupling=coupling.SigmoidalJansenRit(a=G),
-            conduction_speed=np.float64(self.con.speed),
             integrator=self.heunint,
             monitors= (self.mon_eeg,)
         )
