@@ -11,7 +11,7 @@ In the network the delays (tract length / speed) are not rescaled, and neither i
 
   python run_jr_step5.py env --tag mac        versions -> results/step5/env_mac.txt
   python run_jr_step5.py muc                  mu_c(k) on the isolated node -> results/step5/mu_c_by_k.csv
-  python run_jr_step5.py dtcheck              dt 0.1 vs 0.05 at k = 2 (whole brain, 45 s) -> config.json "dt"
+  python run_jr_step5.py dtcheck              dt 0.1 vs 0.05 at k = 3 (whole brain, 45 s) -> config.json "dt"
   python run_jr_step5.py grid --speed 3       15 runs (5 k x 3 seeds, 90 s) -> step5_speed3.csv, psd_speed3_k*_seed*.npz
   python run_jr_step5.py merge                step5_speed3.csv + step5_speed8.csv -> summary, figures, REPORT.md section
 
@@ -27,11 +27,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "results", "step5")
 CFG_F = os.path.join(OUT, "config.json")
 DEFAULT_CFG = dict(
-    lp=0.3, G=10.0, k_list=[1.0, 1.25, 1.5, 1.75, 2.0], noise_mult=3.0, sim_s=90.0, seeds=[1, 2, 3],
+    lp=0.3, G=10.0, k_list=[1.0, 1.5, 2.0, 2.5, 3.0], noise_mult=3.0, sim_s=90.0, seeds=[1, 2, 3],
     speed=3.0, dt=0.1, workers=10, fc_mode="asym",
     node=dict(mu_min=0.10, mu_max=0.25, mu_step=0.0025, T_s=20.0, T_an=10.0, dt=rg.DT, amp_lc=0.1),
     mu_offset=0.02,
-    dtcheck=dict(dt_list=[0.1, 0.05], sim_s=45.0, seed=1, k=2.0, thr_cog=0.1, thr_psd=0.05, thr_rfc=0.05),
+    dtcheck=dict(dt_list=[0.1, 0.05], sim_s=45.0, seed=1, k=3.0, thr_cog=0.1, thr_psd=0.05, thr_rfc=0.05),
     peak_band=[2.0, 20.0], alpha_band=[8.0, 12.0], aper_fit=[2.0, 40.0], aper_excl=[7.0, 14.0],
     hold_ratio=0.75,
 )

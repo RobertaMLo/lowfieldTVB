@@ -1,0 +1,7 @@
+# macOS-26.3-arm64-arm-64bit | arm64 | /Users/robertalorenzi/Documents/4_Postdoc/0_Ongoing/7_ISCRA/lowfieldTVB/.lftvbvenv/bin/python
+python=3.11.9
+numpy=2.4.6
+scipy=1.17.1
+numba=0.67.0
+tvb-library=2.10.0
+matplotlib=3.11.1

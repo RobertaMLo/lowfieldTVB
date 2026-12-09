@@ -1,0 +1,66 @@
+{
+ "lp": 0.3,
+ "G": 10.0,
+ "k_list": [
+  1.0,
+  1.5,
+  2.0,
+  2.5,
+  3.0
+ ],
+ "noise_mult": 3.0,
+ "sim_s": 90.0,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "speed": 3.0,
+ "dt": 0.1,
+ "workers": 10,
+ "fc_mode": "asym",
+ "node": {
+  "mu_min": 0.1,
+  "mu_max": 0.25,
+  "mu_step": 0.0025,
+  "T_s": 20.0,
+  "T_an": 10.0,
+  "dt": 0.0625,
+  "amp_lc": 0.1
+ },
+ "mu_offset": 0.02,
+ "dtcheck": {
+  "dt_list": [
+   0.1,
+   0.05
+  ],
+  "sim_s": 45.0,
+  "seed": 1,
+  "k": 3.0,
+  "thr_cog": 0.1,
+  "thr_psd": 0.05,
+  "thr_rfc": 0.05
+ },
+ "peak_band": [
+  2.0,
+  20.0
+ ],
+ "alpha_band": [
+  8.0,
+  12.0
+ ],
+ "aper_fit": [
+  2.0,
+  40.0
+ ],
+ "aper_excl": [
+  7.0,
+  14.0
+ ],
+ "hold_ratio": 0.75,
+ "mu_c_check": {
+  "max_abs_dmu_c": 0.0,
+  "step": 0.0025,
+  "passed": true
+ }
+}

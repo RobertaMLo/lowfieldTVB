@@ -1,1 +1,4 @@
 .claude/settings.local.json
+
+# step5: raw simulated points (large, regenerable)
+results/step5/*/points/
