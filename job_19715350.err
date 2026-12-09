@@ -1,0 +1,30 @@
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py:76: RuntimeWarning: overflow encountered in exp
+  1.0 + np.exp(self.r * (self.v0 - (y1 - y2)))
+slurmstepd: error: *** JOB 19715350 ON r514c01n04 CANCELLED AT 2026-04-03T16:40:18 DUE TO TIME LIMIT ***
+slurmstepd: error: Detected 1 oom_kill event in StepId=19715350.batch. Some of the step tasks have been OOM Killed.

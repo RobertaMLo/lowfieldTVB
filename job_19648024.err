@@ -1,0 +1,13 @@
+ 
+ 
+ 
+ 
+ 
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/datatypes/surfaces.py:60: UserWarning: Geodesic distance module is unavailable; some functionality for surfaces will be unavailable.
+  warnings.warn(msg)
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 11, in <module>
+    from utils_mypsd import *
+  File "/g100_work/try26_marchett/lowfieldTVB/utils_mypsd.py", line 245
+    dominant_freqs_all.append(dominant_freqs)
+TabError: inconsistent use of tabs and spaces in indentation

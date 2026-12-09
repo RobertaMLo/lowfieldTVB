@@ -1,0 +1,125 @@
+node,label,x,y,z,hemisphere,region_class,hemisphere_source,class_source
+0,Precentral_L,-37.001,-4.3895,37.2193,L,cortex,label,remaining label
+1,Paracentral_Lobule_L,-5.3402,-21.3636,54.6898,L,cortex,label,cortex guard keyword
+2,Supp_Motor_Area_L,-5.567,5.5488,48.1148,L,cortex,label,remaining label
+3,Frontal_Sup_L,-18.5912,29.6307,33.3785,L,cortex,label,remaining label
+4,Frontal_Mid_L,-32.7507,27.1057,26.6284,L,cortex,label,remaining label
+5,Frontal_Inf_Oper_L,-46.0562,8.8723,9.7938,L,cortex,label,remaining label
+6,Frontal_Inf_Tri_L,-43.1685,24.241,6.9321,L,cortex,label,remaining label
+7,Frontal_Sup_Orb_L,-15.8654,39.5923,-12.5702,L,cortex,label,remaining label
+8,Frontal_Mid_Orb_L,-28.1323,42.7231,-8.3922,L,cortex,label,remaining label
+9,Frontal_Inf_Orb_L,-33.1641,26.913,-11.3442,L,cortex,label,remaining label
+10,Olfactory_L,-9.9829,7.0913,-11.5156,L,cortex,label,remaining label
+11,Frontal_Sup_Medial_L,-5.8925,41.9049,24.4193,L,cortex,label,remaining label
+12,Frontal_Mid_Orb_L_1,-6.4675,46.291,-7.1396,L,cortex,label,remaining label
+13,Rectus_L,-5.6152,30.3523,-17.1165,L,cortex,label,remaining label
+14,Insula_L,-32.2536,2.1209,-0.91506,L,cortex,label,remaining label
+15,Cingulum_Ant_L,-6.6834,27.995,8.6532,L,cortex,label,remaining label
+16,Cingulum_Mid_L,-6.5371,-15.8388,30.6827,L,cortex,label,remaining label
+17,Cingulum_Post_L,-3.9736,-39.4676,14.5333,L,cortex,label,remaining label
+18,Heschl_L,-38.9983,-19.5799,6.5868,L,cortex,label,remaining label
+19,Rolandic_Oper_L,-43.9759,-11.3452,9.6043,L,cortex,label,remaining label
+20,Postcentral_L,-39.4881,-20.508,39.2228,L,cortex,label,remaining label
+21,Parietal_Sup_L,-19.5042,-57.6143,45.738,L,cortex,label,cortex guard keyword
+22,Parietal_Inf_L,-37.8472,-43.5152,39.1926,L,cortex,label,cortex guard keyword
+23,SupraMarginal_L,-52.0958,-35.4693,25.0717,L,cortex,label,remaining label
+24,Angular_L,-40.7483,-58.4917,27.6402,L,cortex,label,remaining label
+25,Precuneus_L,-5.924,-49.8331,38.6853,L,cortex,label,remaining label
+26,Fusiform_L,-30.9379,-41.8402,-17.7483,L,cortex,label,remaining label
+27,ParaHippocampal_L,-20.8924,-17.1706,-20.828,L,cortex,label,cortex guard keyword
+28,Temporal_Sup_L,-50.3323,-20.9842,3.0552,L,cortex,label,remaining label
+29,Temporal_Pole_Sup_L,-39.0845,9.4216,-20.1857,L,cortex,label,remaining label
+30,Temporal_Mid_L,-51.8328,-36.4178,-3.3178,L,cortex,label,remaining label
+31,Temporal_Pole_Mid_L,-36.2918,9.6586,-32.6402,L,cortex,label,remaining label
+32,Temporal_Inf_L,-46.3222,-26.7931,-23.3167,L,cortex,label,remaining label
+33,Calcarine_L,-6.3164,-72.2233,3.0723,L,cortex,label,remaining label
+34,Cuneus_L,-5.6428,-71.4531,18.4335,L,cortex,label,remaining label
+35,Lingual_L,-13.6607,-65.2225,-6.2587,L,cortex,label,remaining label
+36,Occipital_Sup_L,-15.0157,-76.9556,19.8694,L,cortex,label,remaining label
+37,Occipital_Mid_L,-29.7114,-76.1264,10.6055,L,cortex,label,remaining label
+38,Occipital_Inf_L,-33.5864,-74.0254,-7.4546,L,cortex,label,remaining label
+39,Left-Thalamus-Proper,-10.3564,-17.8033,3.9573,L,subcortical,label,subcortical keyword
+40,Left-Caudate,-13.4646,6.7649,7.7103,L,subcortical,label,subcortical keyword
+41,Left-Putamen,-23.8652,-0.63276,0.37861,L,subcortical,label,subcortical keyword
+42,Left-Pallidum,-18.617,-5.2483,-1.7804,L,subcortical,label,subcortical keyword
+43,Left-Hippocampus,-23.8665,-22.1298,-13.778,L,subcortical,label,subcortical keyword
+44,Left-Amygdala,-23.201,-5.8668,-18.2594,L,subcortical,label,subcortical keyword
+45,Left-Accumbens-area,-10.0388,8.8692,-7.5329,L,subcortical,label,subcortical keyword
+46,Brain-Stem,-0.29146,-27.4852,-28.7328,M,subcortical,midline keyword,subcortical keyword
+47,Right-Thalamus-Proper,9.8948,-16.2675,3.4053,R,subcortical,label,subcortical keyword
+48,Right-Caudate,11.7102,8.8756,6.8364,R,subcortical,label,subcortical keyword
+49,Right-Putamen,22.4105,2.6079,-1.4507,R,subcortical,label,subcortical keyword
+50,Right-Pallidum,16.9429,-2.404,-2.3329,R,subcortical,label,subcortical keyword
+51,Right-Hippocampus,24.7597,-19.7507,-15.1813,R,subcortical,label,subcortical keyword
+52,Right-Amygdala,21.6289,-4.1121,-18.308,R,subcortical,label,subcortical keyword
+53,Right-Accumbens-area,6.5658,10.5263,-7.7368,R,subcortical,label,subcortical keyword
+54,Precentral_R,36.056,-0.8756,37.0216,R,cortex,label,remaining label
+55,Paracentral_Lobule_R,8.4832,-26.1288,52.5111,R,cortex,label,cortex guard keyword
+56,Supp_Motor_Area_R,7.7976,1.8718,46.8209,R,cortex,label,remaining label
+57,Frontal_Sup_R,18.3393,30.2966,32.8903,R,cortex,label,remaining label
+58,Frontal_Mid_R,31.8592,32.2752,24.3156,R,cortex,label,remaining label
+59,Frontal_Inf_Oper_R,44.9057,16.2789,11.5844,R,cortex,label,remaining label
+60,Frontal_Inf_Tri_R,43.0023,30.0705,7.3596,R,cortex,label,remaining label
+61,Frontal_Sup_Orb_R,13.6161,45.2697,-13.1864,R,cortex,label,remaining label
+62,Frontal_Mid_Orb_R,25.6001,48.5172,-10.1741,R,cortex,label,remaining label
+63,Frontal_Inf_Orb_R,32.4647,30.2573,-12.5725,R,cortex,label,remaining label
+64,Olfactory_R,9.027,9.5199,-11.8627,R,cortex,label,remaining label
+65,Frontal_Sup_Medial_R,6.2632,44.3733,24.6341,R,cortex,label,remaining label
+66,Frontal_Mid_Orb_R_1,5.0721,47.0668,-7.4222,R,cortex,label,remaining label
+67,Rectus_R,4.7297,30.7282,-17.9468,R,cortex,label,remaining label
+68,Insula_R,32.2411,5.6439,-2.1482,R,cortex,label,remaining label
+69,Cingulum_Ant_R,6.0961,29.7018,9.7143,R,cortex,label,remaining label
+70,Cingulum_Mid_R,7.608,-8.96,28.0465,R,cortex,label,remaining label
+71,Cingulum_Post_R,7.3954,-37.983,11.9684,R,cortex,label,remaining label
+72,Heschl_R,41.5438,-13.7547,2.8875,R,cortex,label,remaining label
+73,Rolandic_Oper_R,46.7865,-3.3662,6.4359,R,cortex,label,remaining label
+74,Postcentral_R,37.0296,-17.1154,41.1089,R,cortex,label,remaining label
+75,Parietal_Sup_R,24.9884,-51.6464,48.5525,R,cortex,label,cortex guard keyword
+76,Parietal_Inf_R,41.9072,-36.7247,39.7268,R,cortex,label,cortex guard keyword
+77,SupraMarginal_R,50.7534,-22.9928,28.4451,R,cortex,label,remaining label
+78,Angular_R,43.7528,-47.1608,29.5754,R,cortex,label,remaining label
+79,Precuneus_R,10.5177,-49.0497,34.5686,R,cortex,label,remaining label
+80,Fusiform_R,29.6712,-31.2757,-22.1421,R,cortex,label,remaining label
+81,ParaHippocampal_R,21.6857,-13.8169,-21.9328,R,cortex,label,cortex guard keyword
+82,Temporal_Sup_R,52.5936,-17.6215,0.85238,R,cortex,label,remaining label
+83,Temporal_Pole_Sup_R,38.449,13.484,-20.5091,R,cortex,label,remaining label
+84,Temporal_Mid_R,51.1326,-34.8941,-2.7373,R,cortex,label,remaining label
+85,Temporal_Pole_Mid_R,35.8822,11.2646,-32.9501,R,cortex,label,remaining label
+86,Temporal_Inf_R,47.3821,-28.7718,-23.0664,R,cortex,label,remaining label
+87,Calcarine_R,14.2215,-65.6094,6.3883,R,cortex,label,remaining label
+88,Cuneus_R,13.0435,-72.4826,22.8412,R,cortex,label,remaining label
+89,Lingual_R,14.3397,-63.0785,-5.648,R,cortex,label,remaining label
+90,Occipital_Sup_R,24.4635,-71.8051,23.7622,R,cortex,label,remaining label
+91,Occipital_Mid_R,36.5474,-69.2219,13.8163,R,cortex,label,remaining label
+92,Occipital_Inf_R,33.1819,-76.4628,-6.744,R,cortex,label,remaining label
+93,Left_I_IV,-6.7335,-40.0571,-15.0855,L,cerebellum,label,cerebellar keyword
+94,Left_V,-12.2782,-46.1351,-16.2303,L,cerebellum,label,cerebellar keyword
+95,Left_VI,-21.1561,-55.4779,-20.866,L,cerebellum,label,cerebellar keyword
+96,Left_CrusI,-33.5998,-64.0878,-26.3632,L,cerebellum,label,cerebellar keyword
+97,Left_CrusII,-24.5199,-68.667,-35.9948,L,cerebellum,label,cerebellar keyword
+98,Left_VIIb,-24.0072,-60.7727,-43.4094,L,cerebellum,label,cerebellar keyword
+99,Left_VIIIa,-22.48,-52.2029,-44.4334,L,cerebellum,label,cerebellar keyword
+100,Left_VIIIb,-15.9188,-44.5389,-45.7797,L,cerebellum,label,cerebellar keyword
+101,Left_IX,-6.5742,-47.7841,-40.6833,L,cerebellum,label,cerebellar keyword
+102,Left_X,-20.3368,-32.1389,-38.5729,L,cerebellum,label,cerebellar keyword
+103,Left_Dentate,-14.7258,-54.6197,-30.4561,L,cerebellum,label,cerebellar keyword
+104,Left_Interposed,-6.1821,-52.3179,-25.5462,L,cerebellum,label,cerebellar keyword
+105,Vermis_VI,0.5894,-70.565917,-21.073465,M,cerebellum,midline keyword,cerebellar keyword
+106,Vermis_CrusII,0.537092,-74.749258,-31.344214,M,cerebellum,midline keyword,cerebellar keyword
+107,Vermis_VIIb,-0.204819,-68.108434,-31.104418,M,cerebellum,midline keyword,cerebellar keyword
+108,Vermis_VIIIa,0.195677,-66.965301,-37.786689,M,cerebellum,midline keyword,cerebellar keyword
+109,Vermis_VIIIb,-0.073826,-63.293065,-41.709172,M,cerebellum,midline keyword,cerebellar keyword
+110,Vermis_IX,-0.200985,-55.700493,-37.271921,M,cerebellum,midline keyword,cerebellar keyword
+111,Vermis_X,0.549751,-47.818408,-35.131841,M,cerebellum,midline keyword,cerebellar keyword
+112,Right_Dentate,14.7047,-54.125,-31.1277,R,cerebellum,label,cerebellar keyword
+113,Right_Interposed,6.9828,-51.8908,-26.1667,R,cerebellum,label,cerebellar keyword
+114,Right_I_IV,8.7926,-38.4867,-16.3458,R,cerebellum,label,cerebellar keyword
+115,Right_V,12.8223,-45.9352,-16.5128,R,cerebellum,label,cerebellar keyword
+116,Right_VI,22.6554,-53.2216,-21.4253,R,cerebellum,label,cerebellar keyword
+117,Right_CrusI,35.7295,-62.0902,-26.3204,R,cerebellum,label,cerebellar keyword
+118,Right_CrusII,27.2605,-68.379,-35.3992,R,cerebellum,label,cerebellar keyword
+119,Right_VIIb,27.6652,-59.7575,-43.5073,R,cerebellum,label,cerebellar keyword
+120,Right_VIIIa,24.3056,-52.0679,-45.2913,R,cerebellum,label,cerebellar keyword
+121,Right_VIIIb,15.8541,-44.9884,-46.2777,R,cerebellum,label,cerebellar keyword
+122,Right_IX,5.2018,-47.7863,-41.5957,R,cerebellum,label,cerebellar keyword
+123,Right_X,20.6752,-31.5363,-39.3187,R,cerebellum,label,cerebellar keyword

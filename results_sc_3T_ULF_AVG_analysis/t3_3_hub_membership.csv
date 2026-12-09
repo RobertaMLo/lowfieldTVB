@@ -1,0 +1,30 @@
+label,region_class,3T,ULF,AVG,pattern
+Frontal_Inf_Tri_L,cortex,True,False,False,3T
+Parietal_Sup_R,cortex,True,False,False,3T
+Brain-Stem,subcortical,True,False,False,3T
+Left-Thalamus-Proper,subcortical,True,False,False,3T
+Right-Thalamus-Proper,subcortical,True,False,False,3T
+Precentral_R,cortex,True,False,True,3T + AVG
+Supp_Motor_Area_L,cortex,True,False,True,3T + AVG
+Precuneus_R,cortex,True,True,False,3T + ULF
+Temporal_Mid_L,cortex,True,True,False,3T + ULF
+Frontal_Mid_L,cortex,True,True,True,3T + ULF + AVG
+Frontal_Mid_R,cortex,True,True,True,3T + ULF + AVG
+Frontal_Sup_L,cortex,True,True,True,3T + ULF + AVG
+Occipital_Mid_L,cortex,True,True,True,3T + ULF + AVG
+Postcentral_L,cortex,True,True,True,3T + ULF + AVG
+Postcentral_R,cortex,True,True,True,3T + ULF + AVG
+Precentral_L,cortex,True,True,True,3T + ULF + AVG
+Precuneus_L,cortex,True,True,True,3T + ULF + AVG
+Supp_Motor_Area_R,cortex,True,True,True,3T + ULF + AVG
+Temporal_Mid_R,cortex,True,True,True,3T + ULF + AVG
+Cuneus_R,cortex,False,False,True,AVG
+Frontal_Sup_R,cortex,False,False,True,AVG
+Parietal_Sup_L,cortex,False,False,True,AVG
+Cingulum_Mid_L,cortex,False,True,False,ULF
+Cuneus_L,cortex,False,True,False,ULF
+Occipital_Sup_L,cortex,False,True,False,ULF
+Calcarine_L,cortex,False,True,True,ULF + AVG
+Calcarine_R,cortex,False,True,True,ULF + AVG
+Occipital_Mid_R,cortex,False,True,True,ULF + AVG
+Occipital_Sup_R,cortex,False,True,True,ULF + AVG

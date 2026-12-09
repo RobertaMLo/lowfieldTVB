@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/try_TVB_parall.py", line 232, in <module>
+    class PlotCallback(Callback):
+                       ^^^^^^^^
+NameError: name 'Callback' is not defined

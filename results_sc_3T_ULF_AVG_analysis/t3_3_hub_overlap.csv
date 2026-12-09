@@ -1,0 +1,4 @@
+pair,dice,n_shared,n_unique_first,n_unique_second,shared_hubs
+ULF vs 3T,0.631578947368421,12,7,7,Precentral_L; Frontal_Sup_L; Frontal_Mid_L; Postcentral_L; Precuneus_L; Temporal_Mid_L; Occipital_Mid_L; Supp_Motor_Area_R; Frontal_Mid_R; Postcentral_R; Precuneus_R; Temporal_Mid_R
+AVG vs 3T,0.631578947368421,12,7,7,Precentral_L; Supp_Motor_Area_L; Frontal_Sup_L; Frontal_Mid_L; Postcentral_L; Precuneus_L; Occipital_Mid_L; Precentral_R; Supp_Motor_Area_R; Frontal_Mid_R; Postcentral_R; Temporal_Mid_R
+ULF vs AVG,0.7368421052631579,14,5,5,Precentral_L; Frontal_Sup_L; Frontal_Mid_L; Postcentral_L; Precuneus_L; Calcarine_L; Occipital_Mid_L; Supp_Motor_Area_R; Frontal_Mid_R; Postcentral_R; Temporal_Mid_R; Calcarine_R; Occipital_Sup_R; Occipital_Mid_R

@@ -1,0 +1,22 @@
+stratum_type,stratum,n_edges,nnz_3T,nnz_ULF,nnz_AVG,topK_3T,topK_ULF,topK_AVG
+global,all,7626,4735,2731,5686,2731,2731,2731
+dist_bin,D1 (4-44 mm),1526,1176,815,1226,931,815,972
+dist_bin,D2 (44-61 mm),1525,950,683,1084,637,683,658
+dist_bin,D3 (61-76 mm),1525,890,562,1099,496,562,521
+dist_bin,D4 (76-92 mm),1525,852,407,1080,360,407,342
+dist_bin,D5 (92-138 mm),1525,867,264,1197,307,264,238
+hemi,intra,3306,2167,1638,2233,1642,1638,1655
+hemi,inter,3364,2224,971,2893,890,971,894
+hemi,midline,956,344,122,560,199,122,182
+anat_class,cortico-cortical,3003,2919,1978,2987,1852,1978,1750
+anat_class,cortico-subcortical,1170,1059,578,1160,603,578,689
+anat_class,cortico-cerebellar,2418,237,10,860,0,10,0
+anat_class,subcortico-cerebellar,465,131,0,257,33,0,4
+anat_class,intra-subcortical,105,92,45,105,53,45,69
+anat_class,intra-cerebellar,465,297,120,317,190,120,219
+strength_q3T,Q1,947,947,111,923,0,111,40
+strength_q3T,Q2,947,947,359,947,0,359,230
+strength_q3T,Q3,947,947,580,946,837,580,630
+strength_q3T,Q4,947,947,777,947,947,777,889
+strength_q3T,Q5,947,947,888,947,947,888,931
+strength_q3T,absent_in_3T,2891,0,16,976,0,16,11

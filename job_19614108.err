@@ -1,0 +1,11 @@
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/datatypes/surfaces.py:60: UserWarning: Geodesic distance module is unavailable; some functionality for surfaces will be unavailable.
+  warnings.warn(msg)
+TypeError: only 0-dimensional arrays can be converted to Python scalars
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 72, in <module>
+    sigma[4] = mod.a * mod.A * (.320 - .120) * 50e-7
+    ~~~~~^^^
+ValueError: setting an array element with a sequence.

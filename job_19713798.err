@@ -1,0 +1,2 @@
+slurmstepd: error: *** JOB 19713798 ON r520c04n02 CANCELLED AT 2026-04-02T17:06:54 ***
+slurmstepd: error: Detected 1 oom_kill event in StepId=19713798.batch. Some of the step tasks have been OOM Killed.

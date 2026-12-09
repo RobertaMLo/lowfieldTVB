@@ -1,0 +1,37 @@
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/datatypes/surfaces.py:60: UserWarning: Geodesic distance module is unavailable; some functionality for surfaces will be unavailable.
+  warnings.warn(msg)
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 252, in <module>
+    res = minimize(problem, algorithm, ('n_gen', ngen), seed=1, verbose=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/optimize.py", line 67, in minimize
+    res = algorithm.run()
+          ^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/algorithm.py", line 133, in run
+    self.next()
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/algorithm.py", line 153, in next
+    self.evaluator.eval(self.problem, infills, algorithm=self)
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/evaluator.py", line 69, in eval
+    self._eval(problem, pop[I], evaluate_values_of, **kwargs)
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/evaluator.py", line 90, in _eval
+    out = problem.evaluate(X, return_values_of=evaluate_values_of, return_as_dictionary=True, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/problem.py", line 170, in evaluate
+    _out = self.do(X, return_values_of, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/problem.py", line 212, in do
+    self._evaluate_vectorized(X, out, *args, **kwargs)
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/pymoo/core/problem.py", line 220, in _evaluate_vectorized
+    self._evaluate(X, out, *args, **kwargs)
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 173, in _evaluate
+    _, _, _, _, band_psd_dict_exp = analyze_populations_with_averaged_psd_bands(
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/lowfieldTVB/utils_mypsd.py", line 238, in analyze_populations_with_averaged_psd_bands
+    auc_counts = compute_auc_and_significant_counts(freqs, psd, bands, threshold_ratio)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/lowfieldTVB/utils_mypsd.py", line 155, in compute_auc_and_significant_counts
+    auc = np.trapz(band_psd, band_freqs)
+          ^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numpy/__init__.py", line 792, in __getattr__
+    raise AttributeError(f"module {__name__!r} has no attribute {attr!r}")
+AttributeError: module 'numpy' has no attribute 'trapz'. Did you mean: 'trace'?

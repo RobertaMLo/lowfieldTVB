@@ -1,0 +1,3 @@
+lp,mu,cls,amp_ic0,amp_ic1,freq_ic0,freq_ic1,freq
+0.0,0.05,fixed point,0.0,0.0,nan,nan,nan
+0.0,0.22,limit cycle,2.936648668692996,2.9366484948477343,10.9,10.9,10.9

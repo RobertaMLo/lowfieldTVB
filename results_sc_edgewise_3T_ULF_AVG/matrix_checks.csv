@@ -1,0 +1,4 @@
+matrix,n_nan,n_negative,max,min_nonzero,diag_nonzero,symmetric
+3T,0,0,1.0,6.192e-06,0,False
+ULF,0,0,1.0,1e-06,0,False
+AVG,0,0,0.88936,1.1111e-07,0,False

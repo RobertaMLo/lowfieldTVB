@@ -1,0 +1,526 @@
+ 
+ 
+ 
+ 
+ 
+==============================
+Job started: gio  2 apr 2026, 10.20.38, CEST
+Node: r502n017
+CPUs requested: 8
+==============================
+[init] ratio_exp=0.2653, norm_eeg_exp_mean=0.5159
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:48,297 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:48,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=3.364, lp=0.788: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.167, lp=0.950: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=8.294, lp=0.409: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.541, lp=0.028: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.527, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=7.560, lp=0.538: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.187, lp=0.423: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.102, lp=0.453: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+==========================================================
+n_gen  |  n_eval  | n_nds  |      eps      |   indicator  
+==========================================================
+     1 |        8 |      8 |             - |             -
+[callback] ref_point = [1100000. 1100000.]
+[gen 001] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,040 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,041 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=8.294, lp=0.410: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.876, lp=0.952: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.750, lp=0.792: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.167, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=0.431, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.534, lp=0.442: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.141, lp=0.938: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.187, lp=0.432: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     2 |       16 |      8 |  0.000000E+00 |             f
+[gen 002] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:21:49,564 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,564 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,564 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,564 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,564 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,564 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:49,565 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=4.952, lp=0.070: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.485, lp=0.906: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.167, lp=0.964: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.759, lp=0.938: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.531, lp=0.911: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=8.294, lp=0.412: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.276, lp=0.938: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=8.184, lp=0.409: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     3 |       24 |      8 |  0.000000E+00 |             f
+[gen 003] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+[callback] figure saved: /g100_work/try26_marchett/lowfieldTVB/test_output_optim/img/pareto_gen_003.png
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,647 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:51,648 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=5.111, lp=0.801: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.167, lp=0.882: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.056, lp=0.910: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=3.333, lp=0.935: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.759, lp=0.068: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.352, lp=0.878: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.381, lp=0.872: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.759, lp=0.948: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     4 |       32 |      8 |  0.000000E+00 |             f
+[gen 004] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:21:52,165 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,165 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,165 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,166 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,167 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,167 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=1.522, lp=0.950: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.941, lp=0.888: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.320, lp=0.882: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.208, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.093, lp=0.906: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.771, lp=0.167: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.916, lp=0.074: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.487, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     5 |       40 |      8 |  0.000000E+00 |             f
+[gen 005] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,687 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:52,688 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=2.003, lp=0.102: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.469, lp=0.940: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.105, lp=0.907: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.034, lp=0.948: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.865, lp=0.937: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.260, lp=0.906: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.819, lp=0.865: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.038, lp=0.904: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     6 |       48 |      8 |  0.000000E+00 |             f
+[gen 006] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+[callback] figure saved: /g100_work/try26_marchett/lowfieldTVB/test_output_optim/img/pareto_gen_006.png
+2026-04-02 10:21:53,782 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,782 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,782 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:53,783 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=4.757, lp=0.903: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.841, lp=0.888: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.877, lp=0.102: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.276, lp=0.929: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.578, lp=0.945: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.077, lp=0.897: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.495, lp=0.844: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.914, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     7 |       56 |      8 |  0.000000E+00 |             f
+[gen 007] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,176 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,177 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=5.330, lp=0.069: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.867, lp=1.000: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.877, lp=0.950: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.360, lp=0.903: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.143, lp=0.907: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.522, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.324, lp=0.929: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.164, lp=0.099: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     8 |       64 |      8 |  0.000000E+00 |             f
+[gen 008] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,567 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:54,568 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=5.356, lp=0.069: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.129, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.635, lp=0.092: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.250, lp=0.970: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.012, lp=0.999: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.330, lp=0.067: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.143, lp=0.842: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=2.660, lp=0.891: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+     9 |       72 |      8 |  0.000000E+00 |             f
+[gen 009] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+[callback] figure saved: /g100_work/try26_marchett/lowfieldTVB/test_output_optim/img/pareto_gen_009.png
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:21:55,476 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=4.936, lp=0.999: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.064, lp=0.899: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.143, lp=0.002: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=1.775, lp=0.992: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.497, lp=0.970: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.329, lp=0.949: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=4.256, lp=0.842: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+   Simulation FAILED G=5.356, lp=0.917: can't be set to array([3.]). Need a number.
+  attribute tvb.simulator.simulator.Simulator.conduction_speed = Float(field_type=<class 'float'>, default=3.0, required=False)
+    10 |       80 |      8 |  0.000000E+00 |             f
+[gen 010] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+
+Optimization finished. Pareto front size: (8, 2), (8, 2)
+Elapsed time: 7.8 s (0.1 min)
+[callback] figure saved: /g100_work/try26_marchett/lowfieldTVB/test_output_optim/img/pareto_gen_010.png
+==============================
+Job finished: gio  2 apr 2026, 10.21.57, CEST
+Elapsed time: 79 seconds (1 min 19 sec)
+==============================

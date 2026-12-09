@@ -1,0 +1,107 @@
+ 
+ 
+ 
+ 
+ 
+==============================
+Job started: gio  2 apr 2026, 10.49.53, CEST
+Node: r502n017
+CPUs requested: 8
+==============================
+[init] ratio_exp=0.2653, norm_eeg_exp_mean=0.5159
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,708 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:02,709 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=5.167, lp=0.950: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=1.527, lp=0.949: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=8.294, lp=0.409: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=7.560, lp=0.538: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=3.187, lp=0.423: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=3.102, lp=0.453: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=3.364, lp=0.788: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=5.541, lp=0.028: only 0-dimensional arrays can be converted to Python scalars
+==========================================================
+n_gen  |  n_eval  | n_nds  |      eps      |   indicator  
+==========================================================
+     1 |        8 |      8 |             - |             -
+[callback] ref_point = [1100000. 1100000.]
+[gen 001] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,237 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 10:50:03,238 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   Simulation FAILED G=3.534, lp=0.442: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=5.876, lp=0.952: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=8.294, lp=0.410: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=3.187, lp=0.432: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=3.141, lp=0.938: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=0.431, lp=0.949: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=5.167, lp=0.949: only 0-dimensional arrays can be converted to Python scalars
+   Simulation FAILED G=1.750, lp=0.792: only 0-dimensional arrays can be converted to Python scalars
+     2 |       16 |      8 |  0.000000E+00 |             f
+[gen 002] Pareto size=8, HV=10000000000.000000, min_psd=1000000.0000, min_mean=1000000.0000
+
+Optimization finished. Pareto front size: (8, 2), (8, 2)
+Elapsed time: 1.1 s (0.0 min)
+[callback] figure saved: /g100_work/try26_marchett/lowfieldTVB/test_output_optim/img/pareto_gen_002.png
+==============================
+Job finished: gio  2 apr 2026, 10.50.04, CEST
+Elapsed time: 11 seconds (0 min 11 sec)
+==============================

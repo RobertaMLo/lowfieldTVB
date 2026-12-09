@@ -1,0 +1,4 @@
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 467
+    'period_mon_ms':     period_mon,
+    ^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax

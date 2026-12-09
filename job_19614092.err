@@ -1,0 +1,18 @@
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/datatypes/surfaces.py:60: UserWarning: Geodesic distance module is unavailable; some functionality for surfaces will be unavailable.
+  warnings.warn(msg)
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 34, in <module>
+    regions_name = np.loadtxt('/home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/regions_labels.txt', dtype=str)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 1384, in loadtxt
+    arr = _read(fname, dtype=dtype, comment=comment, delimiter=delimiter,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 1011, in _read
+    fh = np.lib._datasource.open(fname, 'rt', encoding=encoding)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numpy/lib/_datasource.py", line 192, in open
+    return ds.open(path, mode, encoding=encoding, newline=newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numpy/lib/_datasource.py", line 529, in open
+    raise FileNotFoundError(f"{path} not found.")
+FileNotFoundError: /home/neuro_img/Users/Roberta/LOWFIELD_TVB/HC01/regions_labels.txt not found.

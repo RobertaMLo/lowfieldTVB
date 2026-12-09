@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 534, in <module>
+    main(args.pathSC, args.ngen, args.npop, args.ncpu, args.type_acquisition, args.data)
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 482, in main
+    problem = TVBOptimizationProblem(
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 291, in __init__
+    _, _, _, _, band_psd_dict_exp = analyze_populations_with_averaged_psd_bands(
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/lowfieldTVB/utils_mypsd.py", line 218, in analyze_populations_with_averaged_psd_bands
+    nregions, timepoints = signals.shape
+    ^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

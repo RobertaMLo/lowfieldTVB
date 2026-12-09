@@ -1,0 +1,309 @@
+2026-12-08 20:33:32 [+0m00s] pipeline v2 -> /Users/robertalorenzi/Documents/4_Postdoc/0_Ongoing/7_ISCRA/lowfieldTVB/jr_out_v2
+2026-12-08 20:33:32 [+0m00s] parametri: mu=0.22 dt=0.0625 speed=3 sim_s=45 sim_s4=90 workers=10
+2026-12-08 20:34:47 [+1m15s] empirico: CoG mediana 9.86 Hz; FC media aec_orth_bb=0.0940, aec_bb=0.1520, aec_orth_alpha=0.2105
+2026-12-08 20:34:47 [+1m15s] ===== PASSO 1 — diagnosi: lp=0.1, mu=0.22, G×rumore = [(20, 1), (20, 10), (60, 1), (60, 10)], 45 s
+2026-12-08 20:34:47 [+1m15s] [passo 1] 4 simulazioni: 0 già fatte (saltate), 4 da eseguire con 4 processi
+2026-12-08 20:39:46 [+6m14s] [passo 1] sim 1/4 (tot 1/4) | trascorso 4m59s | restante ~4m55s | G=60 lp=0.1 mu=0.2200 noise=10x seed=1 dt=0.0625 wall=294.7s status=ok obj_fc=9.90 obj_spec=4.19 r_fc=0.019 CoG=9.93
+2026-12-08 20:39:47 [+6m14s] [passo 1] sim 2/4 (tot 2/4) | trascorso 4m59s | restante ~4m55s | G=60 lp=0.1 mu=0.2200 noise=1x seed=1 dt=0.0625 wall=295.2s status=ok obj_fc=9.93 obj_spec=5.68 r_fc=0.024 CoG=10.09
+2026-12-08 20:39:51 [+6m18s] [passo 1] sim 3/4 (tot 3/4) | trascorso 5m03s | restante ~4m56s | G=20 lp=0.1 mu=0.2200 noise=1x seed=1 dt=0.0625 wall=299.4s status=ok obj_fc=10.62 obj_spec=7.52 r_fc=-0.069 CoG=10.06
+2026-12-08 20:39:51 [+6m19s] [passo 1] sim 4/4 (tot 4/4) | trascorso 5m04s | restante ~0m00s | G=20 lp=0.1 mu=0.2200 noise=10x seed=1 dt=0.0625 wall=299.9s status=ok obj_fc=10.00 obj_spec=4.84 r_fc=0.022 CoG=9.78
+2026-12-08 20:39:51 [+6m19s] DECISIONE passo 1: limite strutturale -> STOP
+2026-12-08 20:39:52 [+6m19s] pipeline TERMINATA al passo 1 (limite strutturale). Vedi REPORT.md
+===== RILANCIO Tue Dec  8 21:32:20 CET 2026 --start_step 2 --fc_mode asym =====
+2026-12-08 21:32:20 [+0m00s] pipeline v2 -> /Users/robertalorenzi/Documents/4_Postdoc/0_Ongoing/7_ISCRA/lowfieldTVB/jr_out_v2
+2026-12-08 21:32:20 [+0m00s] parametri: mu=0.22 dt=0.0625 speed=3 sim_s=45 sim_s4=90 workers=10 start_step=2 fc_mode=asym
+2026-12-08 21:32:25 [+0m05s] empirico: CoG mediana 9.86 Hz; FC media aec_orth_bb=0.0940, aec_bb=0.1520, aec_orth_alpha=0.2105, bfc_amato=0.0454, pearson_bb=0.0237
+2026-12-08 21:32:25 [+0m05s] start_step=2: i passi precedenti riusano solo i punti salvati
+2026-12-08 21:32:25 [+0m05s] ===== PASSO 1 — diagnosi: lp=0.1, mu=0.22, G×rumore = [(20, 1), (20, 10), (60, 1), (60, 10)], 45 s
+2026-12-08 21:32:25 [+0m05s] [passo 1] 4 simulazioni: 0 già fatte (saltate), 0 da simulare, 4 da ricalcolare (metriche nuove), 0 mancanti ignorate (solo cache), 4 processi
+2026-12-08 21:32:30 [+0m10s] [passo 1] sim 1/4 (tot 1/4) | trascorso 0m05s | restante ~0m15s | G=60 lp=0.1 mu=0.2200 noise=1x seed=1 dt=0.0625 wall=295.2s status=ok obj_fc_asym=9.83 obj_fc_sym=9.93 obj_spec=5.68 r_asym=0.023 r_sym=0.024 CoG=10.09
+2026-12-08 21:32:30 [+0m10s] [passo 1] sim 2/4 (tot 2/4) | trascorso 0m05s | restante ~0m05s | G=20 lp=0.1 mu=0.2200 noise=1x seed=1 dt=0.0625 wall=299.4s status=ok obj_fc_asym=9.93 obj_fc_sym=10.62 obj_spec=7.52 r_asym=-0.017 r_sym=-0.069 CoG=10.06
+2026-12-08 21:32:30 [+0m10s] [passo 1] sim 3/4 (tot 3/4) | trascorso 0m05s | restante ~0m02s | G=60 lp=0.1 mu=0.2200 noise=10x seed=1 dt=0.0625 wall=294.7s status=ok obj_fc_asym=9.83 obj_fc_sym=9.90 obj_spec=4.19 r_asym=0.020 r_sym=0.019 CoG=9.93
+2026-12-08 21:32:30 [+0m10s] [passo 1] sim 4/4 (tot 4/4) | trascorso 0m05s | restante ~0m00s | G=20 lp=0.1 mu=0.2200 noise=10x seed=1 dt=0.0625 wall=299.9s status=ok obj_fc_asym=9.88 obj_fc_sym=10.00 obj_spec=4.84 r_asym=0.028 r_sym=0.022 CoG=9.78
+2026-12-08 21:32:30 [+0m10s] DECISIONE passo 1: a mu=0.22 la FC non emerge: nodi in ciclo limite -> passo 2
+2026-12-08 21:32:30 [+0m10s] ===== PASSO 2 — mappa nodo isolato: 15 mu × 5 lp × 2 condizioni iniziali + 2b verifica dt ([0.0625, 0.1])
+2026-12-08 21:32:30 [+0m10s] [passo 2] 152 simulazioni: 0 già fatte (saltate), 152 da simulare, 0 da ricalcolare (metriche nuove), 10 processi
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 1/152 (tot 1/152) | trascorso 0m14s | restante ~3m31s | nodo lp=0 mu=0.0500 ic=1 amp=0.000 fixed point
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 2/152 (tot 2/152) | trascorso 0m14s | restante ~3m18s | nodo lp=0 mu=0.1500 ic=0 amp=2.632 limit cycle
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 3/152 (tot 3/152) | trascorso 0m14s | restante ~3m18s | nodo lp=0 mu=0.1500 ic=1 amp=2.632 limit cycle
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 4/152 (tot 4/152) | trascorso 0m14s | restante ~3m18s | nodo lp=0 mu=0.1250 ic=0 amp=9.761 limit cycle
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 5/152 (tot 5/152) | trascorso 0m14s | restante ~3m18s | nodo lp=0 mu=0.0500 ic=0 amp=0.000 fixed point
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 6/152 (tot 6/152) | trascorso 0m14s | restante ~3m18s | nodo lp=0 mu=0.0750 ic=1 amp=0.000 fixed point
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 7/152 (tot 7/152) | trascorso 0m14s | restante ~3m19s | nodo lp=0 mu=0.1000 ic=0 amp=0.000 fixed point
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 8/152 (tot 8/152) | trascorso 0m14s | restante ~3m19s | nodo lp=0 mu=0.1250 ic=1 amp=9.761 limit cycle
+2026-12-08 21:32:44 [+0m24s] [passo 2] sim 9/152 (tot 9/152) | trascorso 0m14s | restante ~3m19s | nodo lp=0 mu=0.0750 ic=0 amp=0.000 fixed point
+2026-12-08 21:32:45 [+0m24s] [passo 2] sim 10/152 (tot 10/152) | trascorso 0m14s | restante ~3m20s | nodo lp=0 mu=0.1000 ic=1 amp=0.000 fixed point
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 11/152 (tot 11/152) | trascorso 0m26s | restante ~5m36s | nodo lp=0 mu=0.1750 ic=0 amp=2.872 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 12/152 (tot 12/152) | trascorso 0m26s | restante ~5m07s | nodo lp=0 mu=0.2000 ic=0 amp=2.964 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 13/152 (tot 13/152) | trascorso 0m26s | restante ~4m42s | nodo lp=0 mu=0.2250 ic=0 amp=2.915 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 14/152 (tot 14/152) | trascorso 0m26s | restante ~4m20s | nodo lp=0 mu=0.2250 ic=1 amp=2.915 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 15/152 (tot 15/152) | trascorso 0m26s | restante ~4m01s | nodo lp=0 mu=0.1750 ic=1 amp=2.872 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 16/152 (tot 16/152) | trascorso 0m26s | restante ~3m45s | nodo lp=0 mu=0.2500 ic=1 amp=2.710 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 17/152 (tot 17/152) | trascorso 0m26s | restante ~3m30s | nodo lp=0 mu=0.2000 ic=1 amp=2.964 limit cycle
+2026-12-08 21:32:57 [+0m36s] [passo 2] sim 18/152 (tot 18/152) | trascorso 0m26s | restante ~3m17s | nodo lp=0 mu=0.2500 ic=0 amp=2.710 limit cycle
+2026-12-08 21:32:57 [+0m37s] [passo 2] sim 19/152 (tot 19/152) | trascorso 0m27s | restante ~3m06s | nodo lp=0 mu=0.2750 ic=0 amp=2.300 limit cycle
+2026-12-08 21:32:57 [+0m37s] [passo 2] sim 20/152 (tot 20/152) | trascorso 0m27s | restante ~2m57s | nodo lp=0 mu=0.2750 ic=1 amp=2.300 limit cycle
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 21/152 (tot 21/152) | trascorso 0m39s | restante ~4m04s | nodo lp=0 mu=0.3000 ic=0 amp=1.534 limit cycle
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 22/152 (tot 22/152) | trascorso 0m39s | restante ~3m52s | nodo lp=0 mu=0.3250 ic=1 amp=0.299 limit cycle
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 23/152 (tot 23/152) | trascorso 0m39s | restante ~3m40s | nodo lp=0 mu=0.3000 ic=1 amp=1.533 limit cycle
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 24/152 (tot 24/152) | trascorso 0m39s | restante ~3m30s | nodo lp=0 mu=0.3500 ic=1 amp=0.007 fixed point
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 25/152 (tot 25/152) | trascorso 0m39s | restante ~3m20s | nodo lp=0 mu=0.3750 ic=0 amp=0.000 fixed point
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 26/152 (tot 26/152) | trascorso 0m39s | restante ~3m11s | nodo lp=0 mu=0.3750 ic=1 amp=0.000 fixed point
+2026-12-08 21:33:10 [+0m49s] [passo 2] sim 27/152 (tot 27/152) | trascorso 0m39s | restante ~3m03s | nodo lp=0 mu=0.3250 ic=0 amp=0.304 limit cycle
+2026-12-08 21:33:10 [+0m50s] [passo 2] sim 28/152 (tot 28/152) | trascorso 0m39s | restante ~2m55s | nodo lp=0 mu=0.3500 ic=0 amp=0.007 fixed point
+2026-12-08 21:33:10 [+0m50s] [passo 2] sim 29/152 (tot 29/152) | trascorso 0m40s | restante ~2m48s | nodo lp=0 mu=0.4000 ic=0 amp=0.000 fixed point
+2026-12-08 21:33:10 [+0m50s] [passo 2] sim 30/152 (tot 30/152) | trascorso 0m40s | restante ~2m42s | nodo lp=0 mu=0.4000 ic=1 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m02s] [passo 2] sim 31/152 (tot 31/152) | trascorso 0m52s | restante ~3m23s | nodo lp=0.1 mu=0.0500 ic=0 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m02s] [passo 2] sim 32/152 (tot 32/152) | trascorso 0m52s | restante ~3m16s | nodo lp=0.1 mu=0.0750 ic=0 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m02s] [passo 2] sim 33/152 (tot 33/152) | trascorso 0m52s | restante ~3m08s | nodo lp=0.1 mu=0.0500 ic=1 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m02s] [passo 2] sim 34/152 (tot 34/152) | trascorso 0m52s | restante ~3m01s | nodo lp=0.1 mu=0.1000 ic=1 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m02s] [passo 2] sim 35/152 (tot 35/152) | trascorso 0m52s | restante ~2m55s | nodo lp=0.1 mu=0.1000 ic=0 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m02s] [passo 2] sim 36/152 (tot 36/152) | trascorso 0m52s | restante ~2m49s | nodo lp=0.1 mu=0.0750 ic=1 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m03s] [passo 2] sim 37/152 (tot 37/152) | trascorso 0m53s | restante ~2m43s | nodo lp=0.1 mu=0.1250 ic=0 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m03s] [passo 2] sim 38/152 (tot 38/152) | trascorso 0m53s | restante ~2m38s | nodo lp=0.1 mu=0.1250 ic=1 amp=0.000 fixed point
+2026-12-08 21:33:23 [+1m03s] [passo 2] sim 39/152 (tot 39/152) | trascorso 0m53s | restante ~2m33s | nodo lp=0.1 mu=0.1500 ic=0 amp=12.654 limit cycle
+2026-12-08 21:33:23 [+1m03s] [passo 2] sim 40/152 (tot 40/152) | trascorso 0m53s | restante ~2m28s | nodo lp=0.1 mu=0.1500 ic=1 amp=12.654 limit cycle
+2026-12-08 21:33:35 [+1m15s] [passo 2] sim 41/152 (tot 41/152) | trascorso 1m05s | restante ~2m56s | nodo lp=0.1 mu=0.1750 ic=0 amp=12.695 limit cycle
+2026-12-08 21:33:36 [+1m15s] [passo 2] sim 42/152 (tot 42/152) | trascorso 1m05s | restante ~2m51s | nodo lp=0.1 mu=0.1750 ic=1 amp=12.694 limit cycle
+2026-12-08 21:33:36 [+1m15s] [passo 2] sim 43/152 (tot 43/152) | trascorso 1m05s | restante ~2m45s | nodo lp=0.1 mu=0.2000 ic=1 amp=12.429 limit cycle
+2026-12-08 21:33:36 [+1m15s] [passo 2] sim 44/152 (tot 44/152) | trascorso 1m05s | restante ~2m40s | nodo lp=0.1 mu=0.2000 ic=0 amp=12.429 limit cycle
+2026-12-08 21:33:36 [+1m15s] [passo 2] sim 45/152 (tot 45/152) | trascorso 1m05s | restante ~2m35s | nodo lp=0.1 mu=0.2250 ic=0 amp=11.551 limit cycle
+2026-12-08 21:33:36 [+1m15s] [passo 2] sim 46/152 (tot 46/152) | trascorso 1m05s | restante ~2m31s | nodo lp=0.1 mu=0.2250 ic=1 amp=11.551 limit cycle
+2026-12-08 21:33:36 [+1m16s] [passo 2] sim 47/152 (tot 47/152) | trascorso 1m05s | restante ~2m26s | nodo lp=0.1 mu=0.2500 ic=0 amp=4.660 limit cycle
+2026-12-08 21:33:36 [+1m16s] [passo 2] sim 48/152 (tot 48/152) | trascorso 1m06s | restante ~2m22s | nodo lp=0.1 mu=0.2500 ic=1 amp=4.660 limit cycle
+2026-12-08 21:33:36 [+1m16s] [passo 2] sim 49/152 (tot 49/152) | trascorso 1m06s | restante ~2m19s | nodo lp=0.1 mu=0.2750 ic=0 amp=4.377 limit cycle
+2026-12-08 21:33:37 [+1m16s] [passo 2] sim 50/152 (tot 50/152) | trascorso 1m06s | restante ~2m15s | nodo lp=0.1 mu=0.2750 ic=1 amp=4.377 limit cycle
+2026-12-08 21:33:49 [+1m29s] [passo 2] sim 51/152 (tot 51/152) | trascorso 1m19s | restante ~2m36s | nodo lp=0.1 mu=0.3000 ic=0 amp=4.108 limit cycle
+2026-12-08 21:33:49 [+1m29s] [passo 2] sim 52/152 (tot 52/152) | trascorso 1m19s | restante ~2m32s | nodo lp=0.1 mu=0.3000 ic=1 amp=4.108 limit cycle
+2026-12-08 21:33:49 [+1m29s] [passo 2] sim 53/152 (tot 53/152) | trascorso 1m19s | restante ~2m27s | nodo lp=0.1 mu=0.3250 ic=0 amp=3.779 limit cycle
+2026-12-08 21:33:49 [+1m29s] [passo 2] sim 54/152 (tot 54/152) | trascorso 1m19s | restante ~2m23s | nodo lp=0.1 mu=0.3500 ic=0 amp=3.335 limit cycle
+2026-12-08 21:33:50 [+1m29s] [passo 2] sim 55/152 (tot 55/152) | trascorso 1m19s | restante ~2m20s | nodo lp=0.1 mu=0.3500 ic=1 amp=3.335 limit cycle
+2026-12-08 21:33:50 [+1m29s] [passo 2] sim 56/152 (tot 56/152) | trascorso 1m19s | restante ~2m16s | nodo lp=0.1 mu=0.3750 ic=0 amp=2.703 limit cycle
+2026-12-08 21:33:50 [+1m29s] [passo 2] sim 57/152 (tot 57/152) | trascorso 1m19s | restante ~2m12s | nodo lp=0.1 mu=0.3250 ic=1 amp=3.779 limit cycle
+2026-12-08 21:33:50 [+1m30s] [passo 2] sim 58/152 (tot 58/152) | trascorso 1m20s | restante ~2m09s | nodo lp=0.1 mu=0.3750 ic=1 amp=2.703 limit cycle
+2026-12-08 21:33:50 [+1m30s] [passo 2] sim 59/152 (tot 59/152) | trascorso 1m20s | restante ~2m06s | nodo lp=0.1 mu=0.4000 ic=0 amp=1.682 limit cycle
+2026-12-08 21:33:51 [+1m30s] [passo 2] sim 60/152 (tot 60/152) | trascorso 1m20s | restante ~2m03s | nodo lp=0.1 mu=0.4000 ic=1 amp=1.682 limit cycle
+2026-12-08 21:34:03 [+1m42s] [passo 2] sim 61/152 (tot 61/152) | trascorso 1m32s | restante ~2m18s | nodo lp=0.2 mu=0.0500 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:03 [+1m42s] [passo 2] sim 62/152 (tot 62/152) | trascorso 1m32s | restante ~2m14s | nodo lp=0.2 mu=0.0500 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:03 [+1m43s] [passo 2] sim 63/152 (tot 63/152) | trascorso 1m33s | restante ~2m11s | nodo lp=0.2 mu=0.0750 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:03 [+1m43s] [passo 2] sim 64/152 (tot 64/152) | trascorso 1m33s | restante ~2m08s | nodo lp=0.2 mu=0.1000 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:03 [+1m43s] [passo 2] sim 65/152 (tot 65/152) | trascorso 1m33s | restante ~2m04s | nodo lp=0.2 mu=0.0750 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:03 [+1m43s] [passo 2] sim 66/152 (tot 66/152) | trascorso 1m33s | restante ~2m01s | nodo lp=0.2 mu=0.1000 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:04 [+1m43s] [passo 2] sim 67/152 (tot 67/152) | trascorso 1m33s | restante ~1m58s | nodo lp=0.2 mu=0.1250 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:04 [+1m43s] [passo 2] sim 68/152 (tot 68/152) | trascorso 1m33s | restante ~1m55s | nodo lp=0.2 mu=0.1250 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:04 [+1m44s] [passo 2] sim 69/152 (tot 69/152) | trascorso 1m34s | restante ~1m53s | nodo lp=0.2 mu=0.1500 ic=0 amp=14.118 limit cycle
+2026-12-08 21:34:04 [+1m44s] [passo 2] sim 70/152 (tot 70/152) | trascorso 1m34s | restante ~1m50s | nodo lp=0.2 mu=0.1500 ic=1 amp=14.118 limit cycle
+2026-12-08 21:34:16 [+1m55s] [passo 2] sim 71/152 (tot 71/152) | trascorso 1m45s | restante ~2m00s | nodo lp=0.2 mu=0.1750 ic=0 amp=14.594 limit cycle
+2026-12-08 21:34:16 [+1m56s] [passo 2] sim 72/152 (tot 72/152) | trascorso 1m45s | restante ~1m57s | nodo lp=0.2 mu=0.1750 ic=1 amp=14.594 limit cycle
+2026-12-08 21:34:16 [+1m56s] [passo 2] sim 73/152 (tot 73/152) | trascorso 1m46s | restante ~1m54s | nodo lp=0.2 mu=0.2000 ic=0 amp=14.817 limit cycle
+2026-12-08 21:34:16 [+1m56s] [passo 2] sim 74/152 (tot 74/152) | trascorso 1m46s | restante ~1m52s | nodo lp=0.2 mu=0.2000 ic=1 amp=14.816 limit cycle
+2026-12-08 21:34:16 [+1m56s] [passo 2] sim 75/152 (tot 75/152) | trascorso 1m46s | restante ~1m49s | nodo lp=0.2 mu=0.2250 ic=0 amp=14.865 limit cycle
+2026-12-08 21:34:17 [+1m56s] [passo 2] sim 76/152 (tot 76/152) | trascorso 1m46s | restante ~1m46s | nodo lp=0.2 mu=0.2250 ic=1 amp=14.865 limit cycle
+2026-12-08 21:34:17 [+1m56s] [passo 2] sim 77/152 (tot 77/152) | trascorso 1m46s | restante ~1m44s | nodo lp=0.2 mu=0.2500 ic=0 amp=14.744 limit cycle
+2026-12-08 21:34:17 [+1m57s] [passo 2] sim 78/152 (tot 78/152) | trascorso 1m46s | restante ~1m41s | nodo lp=0.2 mu=0.2500 ic=1 amp=14.748 limit cycle
+2026-12-08 21:34:17 [+1m57s] [passo 2] sim 79/152 (tot 79/152) | trascorso 1m47s | restante ~1m39s | nodo lp=0.2 mu=0.2750 ic=0 amp=14.434 limit cycle
+2026-12-08 21:34:18 [+1m57s] [passo 2] sim 80/152 (tot 80/152) | trascorso 1m47s | restante ~1m37s | nodo lp=0.2 mu=0.2750 ic=1 amp=14.434 limit cycle
+2026-12-08 21:34:29 [+2m08s] [passo 2] sim 81/152 (tot 81/152) | trascorso 1m58s | restante ~1m44s | nodo lp=0.2 mu=0.3000 ic=0 amp=13.763 limit cycle
+2026-12-08 21:34:29 [+2m09s] [passo 2] sim 82/152 (tot 82/152) | trascorso 1m59s | restante ~1m41s | nodo lp=0.2 mu=0.3000 ic=1 amp=13.763 limit cycle
+2026-12-08 21:34:29 [+2m09s] [passo 2] sim 83/152 (tot 83/152) | trascorso 1m59s | restante ~1m39s | nodo lp=0.2 mu=0.3250 ic=0 amp=10.979 limit cycle
+2026-12-08 21:34:29 [+2m09s] [passo 2] sim 84/152 (tot 84/152) | trascorso 1m59s | restante ~1m36s | nodo lp=0.2 mu=0.3250 ic=1 amp=10.988 limit cycle
+2026-12-08 21:34:30 [+2m09s] [passo 2] sim 85/152 (tot 85/152) | trascorso 1m59s | restante ~1m34s | nodo lp=0.2 mu=0.3500 ic=0 amp=5.419 limit cycle
+2026-12-08 21:34:30 [+2m09s] [passo 2] sim 86/152 (tot 86/152) | trascorso 1m59s | restante ~1m32s | nodo lp=0.2 mu=0.3500 ic=1 amp=5.419 limit cycle
+2026-12-08 21:34:30 [+2m10s] [passo 2] sim 87/152 (tot 87/152) | trascorso 2m00s | restante ~1m29s | nodo lp=0.2 mu=0.3750 ic=0 amp=4.895 limit cycle
+2026-12-08 21:34:30 [+2m10s] [passo 2] sim 88/152 (tot 88/152) | trascorso 2m00s | restante ~1m27s | nodo lp=0.2 mu=0.3750 ic=1 amp=4.895 limit cycle
+2026-12-08 21:34:31 [+2m10s] [passo 2] sim 89/152 (tot 89/152) | trascorso 2m00s | restante ~1m25s | nodo lp=0.2 mu=0.4000 ic=0 amp=4.422 limit cycle
+2026-12-08 21:34:31 [+2m11s] [passo 2] sim 90/152 (tot 90/152) | trascorso 2m01s | restante ~1m23s | nodo lp=0.2 mu=0.4000 ic=1 amp=4.422 limit cycle
+2026-12-08 21:34:42 [+2m22s] [passo 2] sim 91/152 (tot 91/152) | trascorso 2m12s | restante ~1m28s | nodo lp=0.3 mu=0.0500 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:42 [+2m22s] [passo 2] sim 92/152 (tot 92/152) | trascorso 2m12s | restante ~1m26s | nodo lp=0.3 mu=0.0500 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:42 [+2m22s] [passo 2] sim 93/152 (tot 93/152) | trascorso 2m12s | restante ~1m24s | nodo lp=0.3 mu=0.0750 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:43 [+2m22s] [passo 2] sim 94/152 (tot 94/152) | trascorso 2m12s | restante ~1m22s | nodo lp=0.3 mu=0.0750 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:43 [+2m22s] [passo 2] sim 95/152 (tot 95/152) | trascorso 2m12s | restante ~1m19s | nodo lp=0.3 mu=0.1000 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:43 [+2m23s] [passo 2] sim 96/152 (tot 96/152) | trascorso 2m12s | restante ~1m17s | nodo lp=0.3 mu=0.1000 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:43 [+2m23s] [passo 2] sim 97/152 (tot 97/152) | trascorso 2m13s | restante ~1m15s | nodo lp=0.3 mu=0.1250 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:43 [+2m23s] [passo 2] sim 98/152 (tot 98/152) | trascorso 2m13s | restante ~1m13s | nodo lp=0.3 mu=0.1250 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:44 [+2m23s] [passo 2] sim 99/152 (tot 99/152) | trascorso 2m13s | restante ~1m11s | nodo lp=0.3 mu=0.1500 ic=0 amp=0.000 fixed point
+2026-12-08 21:34:45 [+2m24s] [passo 2] sim 100/152 (tot 100/152) | trascorso 2m14s | restante ~1m10s | nodo lp=0.3 mu=0.1500 ic=1 amp=0.000 fixed point
+2026-12-08 21:34:55 [+2m35s] [passo 2] sim 101/152 (tot 101/152) | trascorso 2m25s | restante ~1m13s | nodo lp=0.3 mu=0.1750 ic=0 amp=15.766 limit cycle
+2026-12-08 21:34:55 [+2m35s] [passo 2] sim 102/152 (tot 102/152) | trascorso 2m25s | restante ~1m11s | nodo lp=0.3 mu=0.1750 ic=1 amp=15.766 limit cycle
+2026-12-08 21:34:55 [+2m35s] [passo 2] sim 103/152 (tot 103/152) | trascorso 2m25s | restante ~1m09s | nodo lp=0.3 mu=0.2000 ic=0 amp=16.260 limit cycle
+2026-12-08 21:34:56 [+2m35s] [passo 2] sim 104/152 (tot 104/152) | trascorso 2m25s | restante ~1m07s | nodo lp=0.3 mu=0.2000 ic=1 amp=16.260 limit cycle
+2026-12-08 21:34:56 [+2m35s] [passo 2] sim 105/152 (tot 105/152) | trascorso 2m25s | restante ~1m05s | nodo lp=0.3 mu=0.2250 ic=0 amp=16.538 limit cycle
+2026-12-08 21:34:56 [+2m36s] [passo 2] sim 106/152 (tot 106/152) | trascorso 2m26s | restante ~1m03s | nodo lp=0.3 mu=0.2250 ic=1 amp=16.538 limit cycle
+2026-12-08 21:34:56 [+2m36s] [passo 2] sim 107/152 (tot 107/152) | trascorso 2m26s | restante ~1m01s | nodo lp=0.3 mu=0.2500 ic=0 amp=16.678 limit cycle
+2026-12-08 21:34:57 [+2m36s] [passo 2] sim 108/152 (tot 108/152) | trascorso 2m26s | restante ~1m00s | nodo lp=0.3 mu=0.2500 ic=1 amp=16.678 limit cycle
+2026-12-08 21:34:57 [+2m37s] [passo 2] sim 109/152 (tot 109/152) | trascorso 2m27s | restante ~0m58s | nodo lp=0.3 mu=0.2750 ic=0 amp=16.706 limit cycle
+2026-12-08 21:34:58 [+2m37s] [passo 2] sim 110/152 (tot 110/152) | trascorso 2m27s | restante ~0m56s | nodo lp=0.3 mu=0.2750 ic=1 amp=16.706 limit cycle
+2026-12-08 21:35:08 [+2m48s] [passo 2] sim 111/152 (tot 111/152) | trascorso 2m38s | restante ~0m58s | nodo lp=0.3 mu=0.3000 ic=0 amp=16.629 limit cycle
+2026-12-08 21:35:08 [+2m48s] [passo 2] sim 112/152 (tot 112/152) | trascorso 2m38s | restante ~0m56s | nodo lp=0.3 mu=0.3000 ic=1 amp=16.629 limit cycle
+2026-12-08 21:35:09 [+2m48s] [passo 2] sim 113/152 (tot 113/152) | trascorso 2m38s | restante ~0m55s | nodo lp=0.3 mu=0.3250 ic=0 amp=16.433 limit cycle
+2026-12-08 21:35:09 [+2m48s] [passo 2] sim 114/152 (tot 114/152) | trascorso 2m38s | restante ~0m53s | nodo lp=0.3 mu=0.3250 ic=1 amp=16.433 limit cycle
+2026-12-08 21:35:09 [+2m49s] [passo 2] sim 115/152 (tot 115/152) | trascorso 2m39s | restante ~0m51s | nodo lp=0.3 mu=0.3500 ic=0 amp=16.079 limit cycle
+2026-12-08 21:35:09 [+2m49s] [passo 2] sim 116/152 (tot 116/152) | trascorso 2m39s | restante ~0m49s | nodo lp=0.3 mu=0.3500 ic=1 amp=16.079 limit cycle
+2026-12-08 21:35:10 [+2m49s] [passo 2] sim 117/152 (tot 117/152) | trascorso 2m39s | restante ~0m48s | nodo lp=0.3 mu=0.3750 ic=0 amp=15.451 limit cycle
+2026-12-08 21:35:10 [+2m50s] [passo 2] sim 118/152 (tot 118/152) | trascorso 2m39s | restante ~0m46s | nodo lp=0.3 mu=0.3750 ic=1 amp=15.451 limit cycle
+2026-12-08 21:35:10 [+2m50s] [passo 2] sim 119/152 (tot 119/152) | trascorso 2m40s | restante ~0m44s | nodo lp=0.3 mu=0.4000 ic=0 amp=14.042 limit cycle
+2026-12-08 21:35:11 [+2m51s] [passo 2] sim 120/152 (tot 120/152) | trascorso 2m41s | restante ~0m43s | nodo lp=0.3 mu=0.4000 ic=1 amp=14.042 limit cycle
+2026-12-08 21:35:21 [+3m01s] [passo 2] sim 121/152 (tot 121/152) | trascorso 2m51s | restante ~0m44s | nodo lp=0.4 mu=0.0500 ic=0 amp=0.000 fixed point
+2026-12-08 21:35:22 [+3m01s] [passo 2] sim 122/152 (tot 122/152) | trascorso 2m51s | restante ~0m42s | nodo lp=0.4 mu=0.0500 ic=1 amp=0.000 fixed point
+2026-12-08 21:35:22 [+3m02s] [passo 2] sim 123/152 (tot 123/152) | trascorso 2m51s | restante ~0m40s | nodo lp=0.4 mu=0.0750 ic=0 amp=0.000 fixed point
+2026-12-08 21:35:22 [+3m02s] [passo 2] sim 124/152 (tot 124/152) | trascorso 2m52s | restante ~0m39s | nodo lp=0.4 mu=0.0750 ic=1 amp=0.000 fixed point
+2026-12-08 21:35:22 [+3m02s] [passo 2] sim 125/152 (tot 125/152) | trascorso 2m52s | restante ~0m37s | nodo lp=0.4 mu=0.1000 ic=0 amp=0.000 fixed point
+2026-12-08 21:35:23 [+3m02s] [passo 2] sim 126/152 (tot 126/152) | trascorso 2m52s | restante ~0m36s | nodo lp=0.4 mu=0.1000 ic=1 amp=0.000 fixed point
+2026-12-08 21:35:23 [+3m03s] [passo 2] sim 127/152 (tot 127/152) | trascorso 2m52s | restante ~0m34s | nodo lp=0.4 mu=0.1250 ic=0 amp=0.000 fixed point
+2026-12-08 21:35:23 [+3m03s] [passo 2] sim 128/152 (tot 128/152) | trascorso 2m53s | restante ~0m32s | nodo lp=0.4 mu=0.1250 ic=1 amp=0.000 fixed point
+2026-12-08 21:35:24 [+3m03s] [passo 2] sim 129/152 (tot 129/152) | trascorso 2m53s | restante ~0m31s | nodo lp=0.4 mu=0.1500 ic=0 amp=0.000 fixed point
+2026-12-08 21:35:25 [+3m04s] [passo 2] sim 130/152 (tot 130/152) | trascorso 2m54s | restante ~0m29s | nodo lp=0.4 mu=0.1500 ic=1 amp=0.000 fixed point
+2026-12-08 21:35:35 [+3m14s] [passo 2] sim 131/152 (tot 131/152) | trascorso 3m04s | restante ~0m30s | nodo lp=0.4 mu=0.1750 ic=0 amp=16.376 limit cycle
+2026-12-08 21:35:35 [+3m14s] [passo 2] sim 132/152 (tot 132/152) | trascorso 3m04s | restante ~0m28s | nodo lp=0.4 mu=0.1750 ic=1 amp=16.376 limit cycle
+2026-12-08 21:35:35 [+3m15s] [passo 2] sim 133/152 (tot 133/152) | trascorso 3m05s | restante ~0m26s | nodo lp=0.4 mu=0.2000 ic=0 amp=17.265 limit cycle
+2026-12-08 21:35:35 [+3m15s] [passo 2] sim 134/152 (tot 134/152) | trascorso 3m05s | restante ~0m25s | nodo lp=0.4 mu=0.2000 ic=1 amp=17.265 limit cycle
+2026-12-08 21:35:35 [+3m15s] [passo 2] sim 135/152 (tot 135/152) | trascorso 3m05s | restante ~0m23s | nodo lp=0.4 mu=0.2250 ic=0 amp=17.741 limit cycle
+2026-12-08 21:35:36 [+3m15s] [passo 2] sim 136/152 (tot 136/152) | trascorso 3m05s | restante ~0m22s | nodo lp=0.4 mu=0.2250 ic=1 amp=17.741 limit cycle
+2026-12-08 21:35:36 [+3m16s] [passo 2] sim 137/152 (tot 137/152) | trascorso 3m06s | restante ~0m20s | nodo lp=0.4 mu=0.2500 ic=0 amp=18.036 limit cycle
+2026-12-08 21:35:37 [+3m16s] [passo 2] sim 138/152 (tot 138/152) | trascorso 3m06s | restante ~0m19s | nodo lp=0.4 mu=0.2500 ic=1 amp=18.035 limit cycle
+2026-12-08 21:35:37 [+3m17s] [passo 2] sim 139/152 (tot 139/152) | trascorso 3m07s | restante ~0m17s | nodo lp=0.4 mu=0.2750 ic=0 amp=18.213 limit cycle
+2026-12-08 21:35:38 [+3m18s] [passo 2] sim 140/152 (tot 140/152) | trascorso 3m08s | restante ~0m16s | nodo lp=0.4 mu=0.2750 ic=1 amp=18.213 limit cycle
+2026-12-08 21:35:48 [+3m27s] [passo 2] sim 141/152 (tot 141/152) | trascorso 3m17s | restante ~0m15s | nodo lp=0.4 mu=0.3000 ic=1 amp=18.301 limit cycle
+2026-12-08 21:35:48 [+3m28s] [passo 2] sim 142/152 (tot 142/152) | trascorso 3m17s | restante ~0m14s | nodo lp=0.4 mu=0.3000 ic=0 amp=18.301 limit cycle
+2026-12-08 21:35:48 [+3m28s] [passo 2] sim 143/152 (tot 143/152) | trascorso 3m18s | restante ~0m12s | nodo lp=0.4 mu=0.3250 ic=0 amp=18.310 limit cycle
+2026-12-08 21:35:49 [+3m28s] [passo 2] sim 144/152 (tot 144/152) | trascorso 3m18s | restante ~0m11s | nodo lp=0.4 mu=0.3250 ic=1 amp=18.310 limit cycle
+2026-12-08 21:35:49 [+3m28s] [passo 2] sim 145/152 (tot 145/152) | trascorso 3m18s | restante ~0m10s | nodo lp=0.4 mu=0.3500 ic=0 amp=18.244 limit cycle
+2026-12-08 21:35:49 [+3m29s] [passo 2] sim 146/152 (tot 146/152) | trascorso 3m19s | restante ~0m08s | nodo lp=0.4 mu=0.3500 ic=1 amp=18.243 limit cycle
+2026-12-08 21:35:49 [+3m29s] [passo 2] sim 147/152 (tot 147/152) | trascorso 3m19s | restante ~0m07s | nodo lp=0.4 mu=0.3750 ic=0 amp=18.097 limit cycle
+2026-12-08 21:35:50 [+3m29s] [passo 2] sim 148/152 (tot 148/152) | trascorso 3m19s | restante ~0m05s | nodo lp=0.4 mu=0.3750 ic=1 amp=18.097 limit cycle
+2026-12-08 21:35:50 [+3m30s] [passo 2] sim 149/152 (tot 149/152) | trascorso 3m20s | restante ~0m04s | nodo lp=0.4 mu=0.4000 ic=0 amp=17.851 limit cycle
+2026-12-08 21:35:51 [+3m30s] [passo 2] sim 150/152 (tot 150/152) | trascorso 3m20s | restante ~0m03s | nodo lp=0.4 mu=0.4000 ic=1 amp=17.851 limit cycle
+2026-12-08 21:38:52 [+6m32s] [passo 2] sim 151/152 (tot 151/152) | trascorso 6m21s | restante ~0m03s | G=20 lp=0.1 mu=0.2200 noise=3x seed=1 dt=0.1 wall=180.3s status=ok obj_fc_asym=9.91 obj_fc_sym=10.20 obj_spec=5.69 r_asym=-0.001 r_sym=-0.020 CoG=9.95
+2026-12-08 21:40:39 [+8m19s] [passo 2] sim 152/152 (tot 152/152) | trascorso 8m09s | restante ~0m00s | G=20 lp=0.1 mu=0.2200 noise=3x seed=1 dt=0.0625 wall=288.0s status=ok obj_fc_asym=9.90 obj_fc_sym=10.18 obj_spec=5.72 r_asym=0.006 r_sym=-0.013 CoG=9.96
+2026-12-08 21:40:39 [+8m19s] passo 2: lp=0 -> mu_c = 0.1125 (tra 0.1000 [fixed point] e 0.1250)
+2026-12-08 21:40:39 [+8m19s] passo 2: lp=0.1 -> mu_c = 0.1375 (tra 0.1250 [fixed point] e 0.1500)
+2026-12-08 21:40:39 [+8m19s] passo 2: lp=0.2 -> mu_c = 0.1375 (tra 0.1250 [fixed point] e 0.1500)
+2026-12-08 21:40:39 [+8m19s] passo 2: lp=0.3 -> mu_c = 0.1625 (tra 0.1500 [fixed point] e 0.1750)
+2026-12-08 21:40:39 [+8m19s] passo 2: lp=0.4 -> mu_c = 0.1625 (tra 0.1500 [fixed point] e 0.1750)
+2026-12-08 21:40:40 [+8m19s] DECISIONE passo 2b: |ΔCoG|=0.012 Hz, |Δpsd_rmse|=0.003, |Δr_fc|=0.007 -> dt = 0.1 ms nei passi 3-4
+2026-12-08 21:40:40 [+8m19s] passo 3: valori di mu per lp: lp=0: [0.0525, 0.0825, 0.1025, 0.1325]; lp=0.1: [0.0775, 0.1075, 0.1275, 0.1575]; lp=0.2: [0.0775, 0.1075, 0.1275, 0.1575]; lp=0.3: [0.1025, 0.1325, 0.1525, 0.1825]
+2026-12-08 21:40:40 [+8m19s] ===== PASSO 3 — griglia G×lp×mu: 96 simulazioni, 45 s, rumore 3×, dt=0.1
+2026-12-08 21:40:40 [+8m19s] [passo 3] 96 simulazioni: 0 già fatte (saltate), 96 da simulare, 0 da ricalcolare (metriche nuove), 10 processi
+2026-12-08 21:44:20 [+12m00s] [passo 3] sim 1/96 (tot 1/96) | trascorso 3m40s | restante ~35m43s | G=10 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=214.3s status=ok obj_fc_asym=10.17 obj_fc_sym=10.22 obj_spec=4.63 r_asym=-0.028 r_sym=-0.027 CoG=10.10
+2026-12-08 21:44:21 [+12m01s] [passo 3] sim 2/96 (tot 2/96) | trascorso 3m41s | restante ~35m46s | G=10 lp=0 mu=0.0525 noise=3x seed=1 dt=0.1 wall=215.0s status=ok obj_fc_asym=10.17 obj_fc_sym=10.21 obj_spec=4.79 r_asym=-0.027 r_sym=-0.026 CoG=10.14
+2026-12-08 21:44:21 [+12m01s] [passo 3] sim 3/96 (tot 3/96) | trascorso 3m42s | restante ~35m49s | G=10 lp=0.3 mu=0.1025 noise=3x seed=1 dt=0.1 wall=215.4s status=ok obj_fc_asym=9.96 obj_fc_sym=10.06 obj_spec=4.64 r_asym=0.012 r_sym=0.014 CoG=10.06
+2026-12-08 21:44:25 [+12m04s] [passo 3] sim 4/96 (tot 4/96) | trascorso 3m45s | restante ~35m59s | G=10 lp=0.1 mu=0.0775 noise=3x seed=1 dt=0.1 wall=218.9s status=ok obj_fc_asym=9.93 obj_fc_sym=10.00 obj_spec=5.06 r_asym=0.001 r_sym=0.003 CoG=10.16
+2026-12-08 21:44:25 [+12m05s] [passo 3] sim 5/96 (tot 5/96) | trascorso 3m45s | restante ~36m05s | G=20 lp=0.3 mu=0.1025 noise=3x seed=1 dt=0.1 wall=219.0s status=ok obj_fc_asym=6.45 obj_fc_sym=6.58 obj_spec=15.35 r_asym=0.184 r_sym=0.185 CoG=8.48
+2026-12-08 21:44:26 [+12m05s] [passo 3] sim 6/96 (tot 6/96) | trascorso 3m46s | restante ~32m34s | G=20 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=219.8s status=ok obj_fc_asym=6.48 obj_fc_sym=6.36 obj_spec=6.88 r_asym=-0.001 r_sym=0.000 CoG=9.72
+2026-12-08 21:44:27 [+12m06s] [passo 3] sim 7/96 (tot 7/96) | trascorso 3m47s | restante ~32m39s | G=30 lp=0 mu=0.0525 noise=3x seed=1 dt=0.1 wall=220.9s status=ok obj_fc_asym=9.76 obj_fc_sym=10.02 obj_spec=5.95 r_asym=0.041 r_sym=0.021 CoG=10.05
+2026-12-08 21:44:28 [+12m07s] [passo 3] sim 8/96 (tot 8/96) | trascorso 3m48s | restante ~32m43s | G=20 lp=0 mu=0.0525 noise=3x seed=1 dt=0.1 wall=222.0s status=ok obj_fc_asym=10.24 obj_fc_sym=10.38 obj_spec=5.87 r_asym=-0.026 r_sym=-0.033 CoG=9.98
+2026-12-08 21:44:28 [+12m08s] [passo 3] sim 9/96 (tot 9/96) | trascorso 3m49s | restante ~32m48s | G=20 lp=0.1 mu=0.0775 noise=3x seed=1 dt=0.1 wall=222.8s status=ok obj_fc_asym=9.81 obj_fc_sym=9.96 obj_spec=6.88 r_asym=0.031 r_sym=0.025 CoG=9.90
+2026-12-08 21:44:29 [+12m08s] [passo 3] sim 10/96 (tot 10/96) | trascorso 3m49s | restante ~32m50s | G=30 lp=0.1 mu=0.0775 noise=3x seed=1 dt=0.1 wall=223.1s status=ok obj_fc_asym=9.93 obj_fc_sym=10.15 obj_spec=6.08 r_asym=-0.007 r_sym=-0.023 CoG=9.85
+2026-12-08 21:48:45 [+16m25s] [passo 3] sim 11/96 (tot 11/96) | trascorso 8m06s | restante ~1h02m34s | G=30 lp=0.3 mu=0.1025 noise=3x seed=1 dt=0.1 wall=259.6s status=ok obj_fc_asym=8.07 obj_fc_sym=8.97 obj_spec=10.42 r_asym=0.181 r_sym=0.123 CoG=9.59
+2026-12-08 21:48:50 [+16m30s] [passo 3] sim 12/96 (tot 12/96) | trascorso 8m11s | restante ~57m16s | G=30 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=265.2s status=ok obj_fc_asym=9.26 obj_fc_sym=9.72 obj_spec=8.08 r_asym=0.122 r_sym=0.079 CoG=9.75
+2026-12-08 21:49:04 [+16m43s] [passo 3] sim 13/96 (tot 13/96) | trascorso 8m24s | restante ~53m38s | G=40 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=273.7s status=ok obj_fc_asym=9.49 obj_fc_sym=9.89 obj_spec=7.69 r_asym=0.065 r_sym=0.026 CoG=9.71
+2026-12-08 21:49:05 [+16m44s] [passo 3] sim 14/96 (tot 14/96) | trascorso 8m25s | restante ~49m18s | G=40 lp=0 mu=0.0525 noise=3x seed=1 dt=0.1 wall=277.7s status=ok obj_fc_asym=9.70 obj_fc_sym=9.90 obj_spec=5.98 r_asym=0.047 r_sym=0.028 CoG=10.11
+2026-12-08 21:49:09 [+16m48s] [passo 3] sim 15/96 (tot 15/96) | trascorso 8m29s | restante ~45m48s | G=50 lp=0.1 mu=0.0775 noise=3x seed=1 dt=0.1 wall=275.4s status=ok obj_fc_asym=9.66 obj_fc_sym=9.87 obj_spec=5.38 r_asym=0.054 r_sym=0.036 CoG=9.96
+2026-12-08 21:49:23 [+17m03s] [passo 3] sim 16/96 (tot 16/96) | trascorso 8m43s | restante ~43m37s | G=50 lp=0 mu=0.0525 noise=3x seed=1 dt=0.1 wall=291.0s status=ok obj_fc_asym=9.74 obj_fc_sym=9.88 obj_spec=5.67 r_asym=0.037 r_sym=0.027 CoG=10.09
+2026-12-08 21:49:26 [+17m06s] [passo 3] sim 17/96 (tot 17/96) | trascorso 8m47s | restante ~40m47s | G=40 lp=0.1 mu=0.0775 noise=3x seed=1 dt=0.1 wall=296.5s status=ok obj_fc_asym=9.59 obj_fc_sym=9.95 obj_spec=5.48 r_asym=0.045 r_sym=0.006 CoG=9.84
+2026-12-08 21:49:31 [+17m11s] [passo 3] sim 18/96 (tot 18/96) | trascorso 8m51s | restante ~38m23s | G=50 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=297.9s status=ok obj_fc_asym=9.81 obj_fc_sym=10.21 obj_spec=7.15 r_asym=0.045 r_sym=0.001 CoG=9.64
+2026-12-08 21:49:52 [+17m32s] [passo 3] sim 19/96 (tot 19/96) | trascorso 9m12s | restante ~37m18s | G=40 lp=0.3 mu=0.1025 noise=3x seed=1 dt=0.1 wall=321.1s status=ok obj_fc_asym=9.11 obj_fc_sym=10.46 obj_spec=9.54 r_asym=0.110 r_sym=-0.034 CoG=9.65
+2026-12-08 21:49:57 [+17m37s] [passo 3] sim 20/96 (tot 20/96) | trascorso 9m17s | restante ~35m18s | G=50 lp=0.3 mu=0.1025 noise=3x seed=1 dt=0.1 wall=323.4s status=ok obj_fc_asym=9.34 obj_fc_sym=9.95 obj_spec=8.60 r_asym=0.083 r_sym=0.024 CoG=9.58
+2026-12-08 21:53:20 [+21m00s] [passo 3] sim 21/96 (tot 21/96) | trascorso 12m41s | restante ~45m17s | G=60 lp=0 mu=0.0525 noise=3x seed=1 dt=0.1 wall=269.9s status=ok obj_fc_asym=9.81 obj_fc_sym=9.92 obj_spec=5.53 r_asym=0.045 r_sym=0.041 CoG=10.10
+2026-12-08 21:53:36 [+21m15s] [passo 3] sim 22/96 (tot 22/96) | trascorso 12m56s | restante ~43m30s | G=60 lp=0.1 mu=0.0775 noise=3x seed=1 dt=0.1 wall=279.7s status=ok obj_fc_asym=9.78 obj_fc_sym=9.92 obj_spec=5.29 r_asym=0.032 r_sym=0.024 CoG=9.99
+2026-12-08 21:53:38 [+21m17s] [passo 3] sim 23/96 (tot 23/96) | trascorso 12m58s | restante ~41m10s | G=60 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=268.8s status=ok obj_fc_asym=9.55 obj_fc_sym=9.81 obj_spec=5.55 r_asym=0.059 r_sym=0.035 CoG=9.81
+2026-12-08 21:53:51 [+21m30s] [passo 3] sim 24/96 (tot 24/96) | trascorso 13m11s | restante ~39m33s | G=60 lp=0.3 mu=0.1025 noise=3x seed=1 dt=0.1 wall=280.6s status=ok obj_fc_asym=9.25 obj_fc_sym=9.72 obj_spec=7.61 r_asym=0.090 r_sym=0.044 CoG=9.58
+2026-12-08 21:53:52 [+21m32s] [passo 3] sim 25/96 (tot 25/96) | trascorso 13m13s | restante ~37m32s | G=10 lp=0 mu=0.0825 noise=3x seed=1 dt=0.1 wall=278.5s status=ok obj_fc_asym=10.07 obj_fc_sym=10.15 obj_spec=5.95 r_asym=0.002 r_sym=0.000 CoG=9.89
+2026-12-08 21:53:58 [+21m38s] [passo 3] sim 26/96 (tot 26/96) | trascorso 13m19s | restante ~35m51s | G=10 lp=0.1 mu=0.1075 noise=3x seed=1 dt=0.1 wall=270.7s status=ok obj_fc_asym=9.22 obj_fc_sym=9.26 obj_spec=7.42 r_asym=0.109 r_sym=0.113 CoG=9.92
+2026-12-08 21:54:38 [+22m18s] [passo 3] sim 27/96 (tot 27/96) | trascorso 13m58s | restante ~35m42s | G=10 lp=0.3 mu=0.1325 noise=3x seed=1 dt=0.1 wall=301.6s status=ok obj_fc_asym=7.95 obj_fc_sym=7.93 obj_spec=19.08 r_asym=0.148 r_sym=0.151 CoG=7.91
+2026-12-08 21:54:42 [+22m21s] [passo 3] sim 28/96 (tot 28/96) | trascorso 14m02s | restante ~34m05s | G=10 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=310.5s status=ok obj_fc_asym=8.59 obj_fc_sym=8.64 obj_spec=14.12 r_asym=0.132 r_sym=0.133 CoG=8.60
+2026-12-08 21:55:03 [+22m43s] [passo 3] sim 29/96 (tot 29/96) | trascorso 14m23s | restante ~33m15s | G=20 lp=0.1 mu=0.1075 noise=3x seed=1 dt=0.1 wall=301.2s status=ok obj_fc_asym=9.97 obj_fc_sym=10.15 obj_spec=6.48 r_asym=0.014 r_sym=-0.000 CoG=9.86
+2026-12-08 21:55:18 [+22m57s] [passo 3] sim 30/96 (tot 30/96) | trascorso 14m38s | restante ~32m12s | G=20 lp=0 mu=0.0825 noise=3x seed=1 dt=0.1 wall=320.8s status=ok obj_fc_asym=10.19 obj_fc_sym=10.36 obj_spec=6.22 r_asym=-0.022 r_sym=-0.030 CoG=10.03
+2026-12-08 21:57:56 [+25m36s] [passo 3] sim 31/96 (tot 31/96) | trascorso 17m17s | restante ~36m14s | G=20 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=271.1s status=ok obj_fc_asym=8.96 obj_fc_sym=9.18 obj_spec=9.21 r_asym=0.117 r_sym=0.104 CoG=9.72
+2026-12-08 21:58:14 [+25m54s] [passo 3] sim 32/96 (tot 32/96) | trascorso 17m34s | restante ~35m09s | G=20 lp=0.3 mu=0.1325 noise=3x seed=1 dt=0.1 wall=273.7s status=ok obj_fc_asym=3.79 obj_fc_sym=4.22 obj_spec=11.76 r_asym=0.267 r_sym=0.234 CoG=9.40
+2026-12-08 21:58:27 [+26m07s] [passo 3] sim 33/96 (tot 33/96) | trascorso 17m48s | restante ~33m58s | G=30 lp=0 mu=0.0825 noise=3x seed=1 dt=0.1 wall=284.6s status=ok obj_fc_asym=9.74 obj_fc_sym=9.98 obj_spec=6.01 r_asym=0.055 r_sym=0.035 CoG=10.06
+2026-12-08 21:58:48 [+26m27s] [passo 3] sim 34/96 (tot 34/96) | trascorso 18m08s | restante ~33m04s | G=30 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=290.4s status=ok obj_fc_asym=9.27 obj_fc_sym=9.84 obj_spec=8.25 r_asym=0.126 r_sym=0.061 CoG=9.72
+2026-12-08 21:58:48 [+26m28s] [passo 3] sim 35/96 (tot 35/96) | trascorso 18m09s | restante ~31m37s | G=30 lp=0.1 mu=0.1075 noise=3x seed=1 dt=0.1 wall=292.7s status=ok obj_fc_asym=10.08 obj_fc_sym=10.32 obj_spec=5.80 r_asym=-0.027 r_sym=-0.046 CoG=9.85
+2026-12-08 21:59:00 [+26m40s] [passo 3] sim 36/96 (tot 36/96) | trascorso 18m20s | restante ~30m34s | G=30 lp=0.3 mu=0.1325 noise=3x seed=1 dt=0.1 wall=296.7s status=ok obj_fc_asym=8.61 obj_fc_sym=9.81 obj_spec=9.87 r_asym=0.169 r_sym=0.070 CoG=9.69
+2026-12-08 21:59:56 [+27m35s] [passo 3] sim 37/96 (tot 37/96) | trascorso 19m16s | restante ~30m44s | G=40 lp=0 mu=0.0825 noise=3x seed=1 dt=0.1 wall=313.0s status=ok obj_fc_asym=9.72 obj_fc_sym=9.89 obj_spec=5.79 r_asym=0.051 r_sym=0.038 CoG=10.09
+2026-12-08 22:00:17 [+27m56s] [passo 3] sim 38/96 (tot 38/96) | trascorso 19m37s | restante ~29m57s | G=40 lp=0.1 mu=0.1075 noise=3x seed=1 dt=0.1 wall=330.5s status=ok obj_fc_asym=9.64 obj_fc_sym=9.93 obj_spec=5.39 r_asym=0.061 r_sym=0.032 CoG=9.91
+2026-12-08 22:00:22 [+28m02s] [passo 3] sim 39/96 (tot 39/96) | trascorso 19m43s | restante ~28m49s | G=40 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=314.0s status=ok obj_fc_asym=9.71 obj_fc_sym=10.02 obj_spec=7.38 r_asym=0.033 r_sym=0.010 CoG=9.66
+2026-12-08 22:00:54 [+28m34s] [passo 3] sim 40/96 (tot 40/96) | trascorso 20m15s | restante ~28m21s | G=40 lp=0.3 mu=0.1325 noise=3x seed=1 dt=0.1 wall=332.1s status=ok obj_fc_asym=9.15 obj_fc_sym=10.13 obj_spec=8.98 r_asym=0.119 r_sym=0.004 CoG=9.63
+2026-12-08 22:02:37 [+30m17s] [passo 3] sim 41/96 (tot 41/96) | trascorso 21m57s | restante ~29m27s | G=50 lp=0 mu=0.0825 noise=3x seed=1 dt=0.1 wall=275.4s status=ok obj_fc_asym=9.80 obj_fc_sym=9.92 obj_spec=5.60 r_asym=0.037 r_sym=0.033 CoG=10.11
+2026-12-08 22:03:05 [+30m45s] [passo 3] sim 42/96 (tot 42/96) | trascorso 22m26s | restante ~28m50s | G=50 lp=0.1 mu=0.1075 noise=3x seed=1 dt=0.1 wall=286.3s status=ok obj_fc_asym=9.64 obj_fc_sym=9.81 obj_spec=5.36 r_asym=0.060 r_sym=0.046 CoG=9.98
+2026-12-08 22:03:14 [+30m53s] [passo 3] sim 43/96 (tot 43/96) | trascorso 22m34s | restante ~27m49s | G=50 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=281.8s status=ok obj_fc_asym=9.67 obj_fc_sym=10.06 obj_spec=6.32 r_asym=0.033 r_sym=-0.011 CoG=9.72
+2026-12-08 22:03:41 [+31m21s] [passo 3] sim 44/96 (tot 44/96) | trascorso 23m02s | restante ~27m13s | G=60 lp=0 mu=0.0825 noise=3x seed=1 dt=0.1 wall=288.3s status=ok obj_fc_asym=9.83 obj_fc_sym=9.92 obj_spec=5.46 r_asym=0.032 r_sym=0.029 CoG=10.12
+2026-12-08 22:03:42 [+31m21s] [passo 3] sim 45/96 (tot 45/96) | trascorso 23m02s | restante ~26m06s | G=60 lp=0.1 mu=0.1075 noise=3x seed=1 dt=0.1 wall=276.6s status=ok obj_fc_asym=9.71 obj_fc_sym=9.83 obj_spec=5.20 r_asym=0.053 r_sym=0.047 CoG=10.00
+2026-12-08 22:03:57 [+31m37s] [passo 3] sim 46/96 (tot 46/96) | trascorso 23m17s | restante ~25m19s | G=50 lp=0.3 mu=0.1325 noise=3x seed=1 dt=0.1 wall=304.4s status=ok obj_fc_asym=9.47 obj_fc_sym=9.92 obj_spec=7.92 r_asym=0.072 r_sym=0.043 CoG=9.60
+2026-12-08 22:05:00 [+32m40s] [passo 3] sim 47/96 (tot 47/96) | trascorso 24m20s | restante ~25m23s | G=60 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=299.5s status=ok obj_fc_asym=9.56 obj_fc_sym=9.77 obj_spec=5.14 r_asym=0.063 r_sym=0.046 CoG=9.86
+2026-12-08 22:05:30 [+33m10s] [passo 3] sim 48/96 (tot 48/96) | trascorso 24m51s | restante ~24m51s | G=10 lp=0 mu=0.1025 noise=3x seed=1 dt=0.1 wall=303.4s status=ok obj_fc_asym=10.01 obj_fc_sym=10.08 obj_spec=5.86 r_asym=0.010 r_sym=0.011 CoG=9.89
+2026-12-08 22:05:35 [+33m15s] [passo 3] sim 49/96 (tot 49/96) | trascorso 24m56s | restante ~23m55s | G=60 lp=0.3 mu=0.1325 noise=3x seed=1 dt=0.1 wall=313.4s status=ok obj_fc_asym=9.31 obj_fc_sym=9.68 obj_spec=6.79 r_asym=0.112 r_sym=0.078 CoG=9.65
+2026-12-08 22:06:15 [+33m54s] [passo 3] sim 50/96 (tot 50/96) | trascorso 25m35s | restante ~23m32s | G=10 lp=0.1 mu=0.1275 noise=3x seed=1 dt=0.1 wall=315.5s status=ok obj_fc_asym=9.79 obj_fc_sym=9.92 obj_spec=7.54 r_asym=0.032 r_sym=0.037 CoG=9.94
+2026-12-08 22:07:23 [+35m03s] [passo 3] sim 51/96 (tot 51/96) | trascorso 26m44s | restante ~23m35s | G=10 lp=0.2 mu=0.1275 noise=3x seed=1 dt=0.1 wall=281.3s status=ok obj_fc_asym=8.52 obj_fc_sym=8.45 obj_spec=11.27 r_asym=0.096 r_sym=0.096 CoG=9.27
+2026-12-08 22:07:48 [+35m27s] [passo 3] sim 52/96 (tot 52/96) | trascorso 27m08s | restante ~22m58s | G=10 lp=0.3 mu=0.1525 noise=3x seed=1 dt=0.1 wall=277.6s status=ok obj_fc_asym=4.32 obj_fc_sym=3.86 obj_spec=14.67 r_asym=0.140 r_sym=0.122 CoG=8.81
+2026-12-08 22:08:10 [+35m49s] [passo 3] sim 53/96 (tot 53/96) | trascorso 27m30s | restante ~22m19s | G=20 lp=0 mu=0.1025 noise=3x seed=1 dt=0.1 wall=291.4s status=ok obj_fc_asym=10.05 obj_fc_sym=10.23 obj_spec=6.53 r_asym=0.013 r_sym=0.004 CoG=10.11
+2026-12-08 22:08:27 [+36m07s] [passo 3] sim 54/96 (tot 54/96) | trascorso 27m48s | restante ~21m37s | G=20 lp=0.2 mu=0.1275 noise=3x seed=1 dt=0.1 wall=280.9s status=ok obj_fc_asym=8.95 obj_fc_sym=9.40 obj_spec=8.70 r_asym=0.140 r_sym=0.091 CoG=9.76
+2026-12-08 22:09:08 [+36m47s] [passo 3] sim 55/96 (tot 55/96) | trascorso 28m28s | restante ~21m13s | G=20 lp=0.1 mu=0.1275 noise=3x seed=1 dt=0.1 wall=320.8s status=ok obj_fc_asym=9.89 obj_fc_sym=10.04 obj_spec=6.45 r_asym=0.004 r_sym=-0.002 CoG=9.82
+2026-12-08 22:09:25 [+37m04s] [passo 3] sim 56/96 (tot 56/96) | trascorso 28m45s | restante ~20m32s | G=20 lp=0.3 mu=0.1525 noise=3x seed=1 dt=0.1 wall=322.7s status=ok obj_fc_asym=7.00 obj_fc_sym=7.92 obj_spec=10.71 r_asym=0.203 r_sym=0.140 CoG=9.59
+2026-12-08 22:10:08 [+37m47s] [passo 3] sim 57/96 (tot 57/96) | trascorso 29m28s | restante ~20m10s | G=30 lp=0 mu=0.1025 noise=3x seed=1 dt=0.1 wall=302.4s status=ok obj_fc_asym=9.88 obj_fc_sym=10.13 obj_spec=6.19 r_asym=0.023 r_sym=0.002 CoG=10.12
+2026-12-08 22:10:35 [+38m15s] [passo 3] sim 58/96 (tot 58/96) | trascorso 29m56s | restante ~19m36s | G=30 lp=0.1 mu=0.1275 noise=3x seed=1 dt=0.1 wall=299.9s status=ok obj_fc_asym=9.98 obj_fc_sym=10.28 obj_spec=5.57 r_asym=0.001 r_sym=-0.026 CoG=9.86
+2026-12-08 22:11:11 [+38m50s] [passo 3] sim 59/96 (tot 59/96) | trascorso 30m31s | restante ~19m08s | G=30 lp=0.2 mu=0.1275 noise=3x seed=1 dt=0.1 wall=330.8s status=ok obj_fc_asym=9.51 obj_fc_sym=9.93 obj_spec=7.77 r_asym=0.050 r_sym=-0.003 CoG=9.71
+2026-12-08 22:11:42 [+39m21s] [passo 3] sim 60/96 (tot 60/96) | trascorso 31m02s | restante ~18m37s | G=30 lp=0.3 mu=0.1525 noise=3x seed=1 dt=0.1 wall=322.1s status=ok obj_fc_asym=8.79 obj_fc_sym=10.02 obj_spec=9.04 r_asym=0.125 r_sym=-0.005 CoG=9.78
+2026-12-08 22:12:17 [+39m56s] [passo 3] sim 61/96 (tot 61/96) | trascorso 31m37s | restante ~18m08s | G=40 lp=0 mu=0.1025 noise=3x seed=1 dt=0.1 wall=288.3s status=ok obj_fc_asym=9.75 obj_fc_sym=9.90 obj_spec=5.72 r_asym=0.049 r_sym=0.039 CoG=10.11
+2026-12-08 22:12:46 [+40m25s] [passo 3] sim 62/96 (tot 62/96) | trascorso 32m06s | restante ~17m36s | G=40 lp=0.1 mu=0.1275 noise=3x seed=1 dt=0.1 wall=293.0s status=ok obj_fc_asym=9.58 obj_fc_sym=9.84 obj_spec=5.49 r_asym=0.089 r_sym=0.064 CoG=9.96
+2026-12-08 22:13:04 [+40m44s] [passo 3] sim 63/96 (tot 63/96) | trascorso 32m25s | restante ~16m59s | G=40 lp=0.2 mu=0.1275 noise=3x seed=1 dt=0.1 wall=289.8s status=ok obj_fc_asym=9.72 obj_fc_sym=10.05 obj_spec=6.99 r_asym=0.020 r_sym=-0.012 CoG=9.68
+2026-12-08 22:13:25 [+41m04s] [passo 3] sim 64/96 (tot 64/96) | trascorso 32m45s | restante ~16m23s | G=40 lp=0.3 mu=0.1525 noise=3x seed=1 dt=0.1 wall=292.2s status=ok obj_fc_asym=9.30 obj_fc_sym=9.92 obj_spec=8.42 r_asym=0.080 r_sym=0.017 CoG=9.62
+2026-12-08 22:14:30 [+42m10s] [passo 3] sim 65/96 (tot 65/96) | trascorso 33m50s | restante ~16m08s | G=50 lp=0 mu=0.1025 noise=3x seed=1 dt=0.1 wall=317.6s status=ok obj_fc_asym=9.86 obj_fc_sym=9.96 obj_spec=5.48 r_asym=0.029 r_sym=0.025 CoG=10.10
+2026-12-08 22:14:58 [+42m37s] [passo 3] sim 66/96 (tot 66/96) | trascorso 34m18s | restante ~15m36s | G=50 lp=0.1 mu=0.1275 noise=3x seed=1 dt=0.1 wall=328.2s status=ok obj_fc_asym=9.69 obj_fc_sym=9.83 obj_spec=5.33 r_asym=0.061 r_sym=0.052 CoG=9.99
+2026-12-08 22:15:16 [+42m55s] [passo 3] sim 67/96 (tot 67/96) | trascorso 34m36s | restante ~14m59s | G=50 lp=0.2 mu=0.1275 noise=3x seed=1 dt=0.1 wall=303.5s status=ok obj_fc_asym=9.47 obj_fc_sym=9.79 obj_spec=5.78 r_asym=0.093 r_sym=0.059 CoG=9.78
+2026-12-08 22:15:42 [+43m22s] [passo 3] sim 68/96 (tot 68/96) | trascorso 35m03s | restante ~14m26s | G=50 lp=0.3 mu=0.1525 noise=3x seed=1 dt=0.1 wall=302.1s status=ok obj_fc_asym=9.51 obj_fc_sym=10.00 obj_spec=7.58 r_asym=0.085 r_sym=0.039 CoG=9.61
+2026-12-08 22:16:35 [+44m15s] [passo 3] sim 69/96 (tot 69/96) | trascorso 35m56s | restante ~14m04s | G=60 lp=0 mu=0.1025 noise=3x seed=1 dt=0.1 wall=319.8s status=ok obj_fc_asym=9.91 obj_fc_sym=9.99 obj_spec=5.42 r_asym=0.025 r_sym=0.024 CoG=10.12
+2026-12-08 22:17:08 [+44m48s] [passo 3] sim 70/96 (tot 70/96) | trascorso 36m29s | restante ~13m33s | G=60 lp=0.1 mu=0.1275 noise=3x seed=1 dt=0.1 wall=321.3s status=ok obj_fc_asym=9.85 obj_fc_sym=9.96 obj_spec=5.04 r_asym=0.035 r_sym=0.029 CoG=9.98
+2026-12-08 22:17:24 [+45m04s] [passo 3] sim 71/96 (tot 71/96) | trascorso 36m44s | restante ~12m56s | G=60 lp=0.2 mu=0.1275 noise=3x seed=1 dt=0.1 wall=302.2s status=ok obj_fc_asym=9.61 obj_fc_sym=9.79 obj_spec=5.22 r_asym=0.066 r_sym=0.055 CoG=9.90
+2026-12-08 22:17:58 [+45m37s] [passo 3] sim 72/96 (tot 72/96) | trascorso 37m18s | restante ~12m26s | G=60 lp=0.3 mu=0.1525 noise=3x seed=1 dt=0.1 wall=307.4s status=ok obj_fc_asym=9.39 obj_fc_sym=9.70 obj_spec=6.31 r_asym=0.099 r_sym=0.075 CoG=9.71
+2026-12-08 22:18:09 [+45m48s] [passo 3] sim 73/96 (tot 73/96) | trascorso 37m29s | restante ~11m49s | G=10 lp=0 mu=0.1325 noise=3x seed=1 dt=0.1 wall=299.2s status=ok obj_fc_asym=10.06 obj_fc_sym=10.15 obj_spec=5.69 r_asym=-0.018 r_sym=-0.018 CoG=9.92
+2026-12-08 22:18:24 [+46m04s] [passo 3] sim 74/96 (tot 74/96) | trascorso 37m45s | restante ~11m13s | G=10 lp=0.1 mu=0.1575 noise=3x seed=1 dt=0.1 wall=294.5s status=ok obj_fc_asym=9.77 obj_fc_sym=9.95 obj_spec=7.21 r_asym=0.070 r_sym=0.062 CoG=9.80
+2026-12-08 22:19:41 [+47m21s] [passo 3] sim 75/96 (tot 75/96) | trascorso 39m02s | restante ~10m56s | G=10 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=306.6s status=ok obj_fc_asym=8.32 obj_fc_sym=8.48 obj_spec=8.58 r_asym=0.145 r_sym=0.128 CoG=9.79
+2026-12-08 22:20:24 [+48m03s] [passo 3] sim 76/96 (tot 76/96) | trascorso 39m44s | restante ~10m27s | G=10 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=320.8s status=ok obj_fc_asym=3.07 obj_fc_sym=2.99 obj_spec=10.81 r_asym=0.239 r_sym=0.193 CoG=9.50
+2026-12-08 22:20:35 [+48m15s] [passo 3] sim 77/96 (tot 77/96) | trascorso 39m55s | restante ~9m51s | G=20 lp=0 mu=0.1325 noise=3x seed=1 dt=0.1 wall=314.3s status=ok obj_fc_asym=9.96 obj_fc_sym=10.18 obj_spec=6.61 r_asym=-0.002 r_sym=-0.010 CoG=10.17
+2026-12-08 22:20:53 [+48m33s] [passo 3] sim 78/96 (tot 78/96) | trascorso 40m13s | restante ~9m17s | G=20 lp=0.1 mu=0.1575 noise=3x seed=1 dt=0.1 wall=305.5s status=ok obj_fc_asym=10.12 obj_fc_sym=10.32 obj_spec=5.97 r_asym=-0.031 r_sym=-0.042 CoG=9.88
+2026-12-08 22:22:00 [+49m39s] [passo 3] sim 79/96 (tot 79/96) | trascorso 41m20s | restante ~8m54s | G=20 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=319.5s status=ok obj_fc_asym=9.07 obj_fc_sym=9.52 obj_spec=7.78 r_asym=0.118 r_sym=0.057 CoG=9.83
+2026-12-08 22:22:36 [+50m16s] [passo 3] sim 80/96 (tot 80/96) | trascorso 41m57s | restante ~8m23s | G=30 lp=0 mu=0.1325 noise=3x seed=1 dt=0.1 wall=307.6s status=ok obj_fc_asym=9.89 obj_fc_sym=10.09 obj_spec=6.07 r_asym=0.012 r_sym=-0.004 CoG=10.14
+2026-12-08 22:22:41 [+50m20s] [passo 3] sim 81/96 (tot 81/96) | trascorso 42m01s | restante ~7m47s | G=20 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=327.1s status=ok obj_fc_asym=8.30 obj_fc_sym=9.78 obj_spec=9.47 r_asym=0.154 r_sym=0.059 CoG=9.99
+2026-12-08 22:23:06 [+50m45s] [passo 3] sim 82/96 (tot 82/96) | trascorso 42m26s | restante ~7m15s | G=30 lp=0.1 mu=0.1575 noise=3x seed=1 dt=0.1 wall=303.1s status=ok obj_fc_asym=9.82 obj_fc_sym=10.17 obj_spec=5.40 r_asym=0.014 r_sym=-0.019 CoG=9.89
+2026-12-08 22:23:18 [+50m57s] [passo 3] sim 83/96 (tot 83/96) | trascorso 42m38s | restante ~6m41s | G=30 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=304.1s status=ok obj_fc_asym=9.70 obj_fc_sym=9.99 obj_spec=7.19 r_asym=0.001 r_sym=-0.018 CoG=9.73
+2026-12-08 22:23:43 [+51m23s] [passo 3] sim 84/96 (tot 84/96) | trascorso 43m03s | restante ~6m09s | G=30 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=313.9s status=ok obj_fc_asym=9.22 obj_fc_sym=10.22 obj_spec=8.31 r_asym=0.072 r_sym=-0.053 CoG=9.78
+2026-12-08 22:25:14 [+52m53s] [passo 3] sim 85/96 (tot 85/96) | trascorso 44m34s | restante ~5m46s | G=40 lp=0 mu=0.1325 noise=3x seed=1 dt=0.1 wall=327.5s status=ok obj_fc_asym=9.73 obj_fc_sym=9.85 obj_spec=5.65 r_asym=0.052 r_sym=0.046 CoG=10.12
+2026-12-08 22:25:51 [+53m30s] [passo 3] sim 86/96 (tot 86/96) | trascorso 45m11s | restante ~5m15s | G=40 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=311.1s status=ok obj_fc_asym=9.65 obj_fc_sym=10.04 obj_spec=6.48 r_asym=0.037 r_sym=-0.003 CoG=9.72
+2026-12-08 22:26:02 [+53m42s] [passo 3] sim 87/96 (tot 87/96) | trascorso 45m23s | restante ~4m42s | G=40 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=304.5s status=ok obj_fc_asym=9.62 obj_fc_sym=10.00 obj_spec=7.70 r_asym=0.056 r_sym=0.027 CoG=9.67
+2026-12-08 22:26:12 [+53m52s] [passo 3] sim 88/96 (tot 88/96) | trascorso 45m33s | restante ~4m08s | G=40 lp=0.1 mu=0.1575 noise=3x seed=1 dt=0.1 wall=344.0s status=ok obj_fc_asym=9.73 obj_fc_sym=9.93 obj_spec=5.22 r_asym=0.058 r_sym=0.040 CoG=9.95
+2026-12-08 22:27:02 [+54m42s] [passo 3] sim 89/96 (tot 89/96) | trascorso 46m23s | restante ~3m39s | G=50 lp=0 mu=0.1325 noise=3x seed=1 dt=0.1 wall=298.6s status=ok obj_fc_asym=9.90 obj_fc_sym=10.00 obj_spec=5.35 r_asym=0.025 r_sym=0.023 CoG=10.10
+2026-12-08 22:27:24 [+55m04s] [passo 3] sim 90/96 (tot 90/96) | trascorso 46m45s | restante ~3m07s | G=50 lp=0.1 mu=0.1575 noise=3x seed=1 dt=0.1 wall=283.8s status=ok obj_fc_asym=9.70 obj_fc_sym=9.83 obj_spec=5.08 r_asym=0.055 r_sym=0.049 CoG=9.98
+2026-12-08 22:27:48 [+55m28s] [passo 3] sim 91/96 (tot 91/96) | trascorso 47m09s | restante ~2m35s | G=50 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=303.8s status=ok obj_fc_asym=9.49 obj_fc_sym=9.74 obj_spec=5.26 r_asym=0.099 r_sym=0.076 CoG=9.85
+2026-12-08 22:27:50 [+55m30s] [passo 3] sim 92/96 (tot 92/96) | trascorso 47m10s | restante ~2m03s | G=50 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=280.4s status=ok obj_fc_asym=9.35 obj_fc_sym=9.78 obj_spec=7.08 r_asym=0.091 r_sym=0.048 CoG=9.63
+2026-12-08 22:27:52 [+55m32s] [passo 3] sim 93/96 (tot 93/96) | trascorso 47m13s | restante ~1m31s | G=60 lp=0 mu=0.1325 noise=3x seed=1 dt=0.1 wall=270.3s status=ok obj_fc_asym=9.91 obj_fc_sym=9.98 obj_spec=5.26 r_asym=0.025 r_sym=0.024 CoG=10.10
+2026-12-08 22:28:26 [+56m06s] [passo 3] sim 94/96 (tot 94/96) | trascorso 47m47s | restante ~1m01s | G=60 lp=0.1 mu=0.1575 noise=3x seed=1 dt=0.1 wall=279.8s status=ok obj_fc_asym=9.78 obj_fc_sym=9.88 obj_spec=4.90 r_asym=0.034 r_sym=0.031 CoG=9.98
+2026-12-08 22:29:25 [+57m05s] [passo 3] sim 95/96 (tot 95/96) | trascorso 48m46s | restante ~0m31s | G=60 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=248.2s status=ok obj_fc_asym=9.68 obj_fc_sym=9.83 obj_spec=5.05 r_asym=0.052 r_sym=0.043 CoG=9.90
+2026-12-08 22:29:46 [+57m25s] [passo 3] sim 96/96 (tot 96/96) | trascorso 49m06s | restante ~0m00s | G=60 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=231.5s status=ok obj_fc_asym=9.48 obj_fc_sym=9.72 obj_spec=5.80 r_asym=0.103 r_sym=0.089 CoG=9.77
+2026-12-08 22:29:46 [+57m25s] passo 3: 96 punti validi, fronte di Pareto con 11 punti
+2026-12-08 22:29:47 [+57m26s] DECISIONE passo 4: Pareto con 11 punti > 6 → tengo migliore obj_fc, migliore obj_spec e i restanti con somma normalizzata più bassa
+2026-12-08 22:29:47 [+57m26s] DECISIONE passo 4: punti selezionati: G=10 lp=0.3 mu=0.1825; G=10 lp=0.2 mu=0.0775; G=20 lp=0.2 mu=0.0775; G=50 lp=0.2 mu=0.1575; G=60 lp=0.2 mu=0.1075; G=60 lp=0.2 mu=0.1575
+2026-12-08 22:29:47 [+57m26s] ===== PASSO 4 — conferma: 6 punti × seed [1, 2, 3], 90 s
+2026-12-08 22:29:47 [+57m26s] [passo 4] 18 simulazioni: 0 già fatte (saltate), 18 da simulare, 0 da ricalcolare (metriche nuove), 10 processi
+2026-12-08 22:34:47 [+1h02m26s] [passo 4] ... in corso: 0/18 completate, trascorso 5m00s
+2026-12-08 22:36:45 [+1h04m25s] [passo 4] sim 1/18 (tot 1/18) | trascorso 6m58s | restante ~13m34s | G=10 lp=0.2 mu=0.0775 noise=3x seed=2 dt=0.1 wall=406.8s status=ok obj_fc_asym=16.66 obj_fc_sym=16.70 obj_spec=4.99 r_asym=0.023 r_sym=0.024 CoG=10.12
+2026-12-08 22:36:47 [+1h04m27s] [passo 4] sim 2/18 (tot 2/18) | trascorso 7m00s | restante ~13m36s | G=20 lp=0.2 mu=0.0775 noise=3x seed=3 dt=0.1 wall=408.7s status=ok obj_fc_asym=7.09 obj_fc_sym=6.98 obj_spec=8.62 r_asym=0.021 r_sym=0.022 CoG=9.54
+2026-12-08 22:36:50 [+1h04m30s] [passo 4] sim 3/18 (tot 3/18) | trascorso 7m03s | restante ~13m38s | G=10 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=411.5s status=ok obj_fc_asym=16.84 obj_fc_sym=16.89 obj_spec=5.00 r_asym=-0.004 r_sym=-0.003 CoG=10.13
+2026-12-08 22:36:50 [+1h04m30s] [passo 4] sim 4/18 (tot 4/18) | trascorso 7m04s | restante ~13m39s | G=20 lp=0.2 mu=0.0775 noise=3x seed=2 dt=0.1 wall=411.7s status=ok obj_fc_asym=8.02 obj_fc_sym=7.90 obj_spec=7.84 r_asym=0.015 r_sym=0.015 CoG=9.71
+2026-12-08 22:36:51 [+1h04m31s] [passo 4] sim 5/18 (tot 5/18) | trascorso 7m04s | restante ~13m40s | G=10 lp=0.2 mu=0.0775 noise=3x seed=3 dt=0.1 wall=412.4s status=ok obj_fc_asym=16.91 obj_fc_sym=16.96 obj_spec=5.09 r_asym=-0.028 r_sym=-0.028 CoG=10.16
+2026-12-08 22:36:58 [+1h04m37s] [passo 4] sim 6/18 (tot 6/18) | trascorso 7m11s | restante ~13m43s | G=20 lp=0.2 mu=0.0775 noise=3x seed=1 dt=0.1 wall=418.7s status=ok obj_fc_asym=10.58 obj_fc_sym=10.45 obj_spec=7.82 r_asym=0.002 r_sym=0.003 CoG=9.64
+2026-12-08 22:36:59 [+1h04m39s] [passo 4] sim 7/18 (tot 7/18) | trascorso 7m12s | restante ~13m46s | G=10 lp=0.3 mu=0.1825 noise=3x seed=1 dt=0.1 wall=420.1s status=ok obj_fc_asym=6.85 obj_fc_sym=6.30 obj_spec=12.07 r_asym=0.252 r_sym=0.195 CoG=9.48
+2026-12-08 22:37:00 [+1h04m39s] [passo 4] sim 8/18 (tot 8/18) | trascorso 7m13s | restante ~6m54s | G=10 lp=0.3 mu=0.1825 noise=3x seed=2 dt=0.1 wall=420.5s status=ok obj_fc_asym=3.93 obj_fc_sym=4.14 obj_spec=11.88 r_asym=0.283 r_sym=0.239 CoG=9.52
+2026-12-08 22:37:00 [+1h04m40s] [passo 4] sim 9/18 (tot 9/18) | trascorso 7m13s | restante ~6m55s | G=50 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=421.1s status=ok obj_fc_asym=15.89 obj_fc_sym=16.24 obj_spec=6.03 r_asym=0.106 r_sym=0.076 CoG=9.86
+2026-12-08 22:37:00 [+1h04m40s] [passo 4] sim 10/18 (tot 10/18) | trascorso 7m13s | restante ~5m47s | G=10 lp=0.3 mu=0.1825 noise=3x seed=3 dt=0.1 wall=421.2s status=ok obj_fc_asym=8.89 obj_fc_sym=7.83 obj_spec=12.06 r_asym=0.264 r_sym=0.205 CoG=9.48
+2026-12-08 22:42:00 [+1h09m40s] [passo 4] ... in corso: 10/18 completate, trascorso 12m14s
+2026-12-08 22:43:20 [+1h11m00s] [passo 4] sim 11/18 (tot 11/18) | trascorso 13m33s | restante ~8m38s | G=50 lp=0.2 mu=0.1575 noise=3x seed=3 dt=0.1 wall=384.4s status=ok obj_fc_asym=16.13 obj_fc_sym=16.48 obj_spec=6.04 r_asym=0.039 r_sym=0.008 CoG=9.87
+2026-12-08 22:43:26 [+1h11m06s] [passo 4] sim 12/18 (tot 12/18) | trascorso 13m39s | restante ~6m50s | G=60 lp=0.2 mu=0.1575 noise=3x seed=2 dt=0.1 wall=377.9s status=ok obj_fc_asym=16.32 obj_fc_sym=16.53 obj_spec=5.80 r_asym=0.059 r_sym=0.045 CoG=9.90
+2026-12-08 22:43:29 [+1h11m09s] [passo 4] sim 13/18 (tot 13/18) | trascorso 13m42s | restante ~5m16s | G=50 lp=0.2 mu=0.1575 noise=3x seed=2 dt=0.1 wall=394.9s status=ok obj_fc_asym=15.66 obj_fc_sym=15.96 obj_spec=6.03 r_asym=0.137 r_sym=0.115 CoG=9.87
+2026-12-08 22:43:32 [+1h11m12s] [passo 4] sim 14/18 (tot 14/18) | trascorso 13m45s | restante ~3m56s | G=60 lp=0.2 mu=0.1575 noise=3x seed=3 dt=0.1 wall=383.8s status=ok obj_fc_asym=16.21 obj_fc_sym=16.41 obj_spec=5.77 r_asym=0.040 r_sym=0.024 CoG=9.90
+2026-12-08 22:43:36 [+1h11m15s] [passo 4] sim 15/18 (tot 15/18) | trascorso 13m49s | restante ~2m46s | G=60 lp=0.2 mu=0.1075 noise=3x seed=2 dt=0.1 wall=397.2s status=ok obj_fc_asym=15.96 obj_fc_sym=16.24 obj_spec=5.96 r_asym=0.097 r_sym=0.079 CoG=9.87
+2026-12-08 22:43:41 [+1h11m21s] [passo 4] sim 16/18 (tot 16/18) | trascorso 13m55s | restante ~1m44s | G=60 lp=0.2 mu=0.1075 noise=3x seed=1 dt=0.1 wall=403.2s status=ok obj_fc_asym=15.87 obj_fc_sym=16.16 obj_spec=6.02 r_asym=0.093 r_sym=0.071 CoG=9.89
+2026-12-08 22:43:47 [+1h11m26s] [passo 4] sim 17/18 (tot 17/18) | trascorso 14m00s | restante ~0m49s | G=60 lp=0.2 mu=0.1075 noise=3x seed=3 dt=0.1 wall=407.9s status=ok obj_fc_asym=16.08 obj_fc_sym=16.37 obj_spec=5.97 r_asym=0.064 r_sym=0.044 CoG=9.87
+2026-12-08 22:43:57 [+1h11m37s] [passo 4] sim 18/18 (tot 18/18) | trascorso 14m10s | restante ~0m00s | G=60 lp=0.2 mu=0.1575 noise=3x seed=1 dt=0.1 wall=411.9s status=ok obj_fc_asym=15.93 obj_fc_sym=16.14 obj_spec=5.83 r_asym=0.089 r_sym=0.076 CoG=9.91
+2026-12-08 22:43:57 [+1h11m37s] DECISIONE passo 4: punto consigliato G=20 lp=0.2 mu=0.0775 (obj_fc+obj_spec medio 16.66)
+2026-12-08 22:44:01 [+1h11m40s] pipeline COMPLETATA in 1h11m40s. Report: /Users/robertalorenzi/Documents/4_Postdoc/0_Ongoing/7_ISCRA/lowfieldTVB/jr_out_v2/REPORT.md

@@ -1,0 +1,225 @@
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/numba/np/ufunc/gufunc.py:263: RuntimeWarning: overflow encountered in _numba_dfun_jr
+  return self.ufunc(*args, **kwargs)
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/simulator/coupling.py:372: RuntimeWarning: overflow encountered in exp
+  (self.cmax - self.cmin) / (1.0 + numpy.exp(self.r * (self.midpoint - (x_j[:, 0] - x_j[:, 1]))))
+slurmstepd: error: *** JOB 19650902 ON r502n017 CANCELLED AT 2026-03-30T23:45:12 DUE TO TIME LIMIT ***

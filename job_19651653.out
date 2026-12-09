@@ -1,0 +1,158 @@
+ 
+ 
+ 
+ 
+ 
+==============================
+Job started: lun 30 mar 2026, 16.49.33, CEST
+Node: r502n017
+CPUs requested: 4
+==============================
+[init] ratio_exp=0.2653, norm_eeg_exp_mean=0.5159
+2026-03-30 16:49:47,107 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 16:49:47,107 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 16:49:47,107 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 16:49:47,107 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 16:49:47,108 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=1.527, lp=0.949 -> psd_err=2.2309, mean_err=0.0889
+2026-03-30 17:58:08,789 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 17:58:08,800 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 17:58:08,800 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 17:58:08,801 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=3.187, lp=0.423 -> psd_err=1.1919, mean_err=0.1711
+2026-03-30 17:58:18,909 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 17:58:18,910 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 17:58:18,910 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 17:58:18,910 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=5.167, lp=0.950 -> psd_err=2.4717, mean_err=0.1647
+2026-03-30 17:58:29,297 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 17:58:29,298 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 17:58:29,298 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 17:58:29,298 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=8.294, lp=0.409 -> psd_err=0.7838, mean_err=0.1880
+2026-03-30 17:58:30,802 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 17:58:30,803 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 17:58:30,803 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 17:58:30,803 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=5.541, lp=0.028 -> psd_err=0.0951, mean_err=0.1066
+   G=7.560, lp=0.538 -> psd_err=2.1723, mean_err=0.2063
+   G=3.102, lp=0.453 -> psd_err=1.4861, mean_err=0.1705
+   G=3.364, lp=0.788 -> psd_err=88.2186, mean_err=0.0123
+==========================================================
+n_gen  |  n_eval  | n_nds  |      eps      |   indicator  
+==========================================================
+     1 |        8 |      3 |             - |             -
+[callback] ref_point = [97.04047829  0.22692717]
+[gen 001] Pareto size=3, HV=14.020212
+2026-03-30 19:07:18,926 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 19:07:18,926 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 19:07:18,926 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 19:07:18,926 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 19:07:18,927 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=3.102, lp=0.460 -> psd_err=1.5618, mean_err=0.1706
+2026-03-30 20:15:38,009 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 20:15:38,009 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 20:15:38,009 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 20:15:38,009 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=8.294, lp=0.010 -> psd_err=0.1404, mean_err=0.0625
+2026-03-30 20:15:55,862 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 20:15:55,863 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 20:15:55,863 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 20:15:55,863 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=1.680, lp=0.949 -> psd_err=2.2539, mean_err=0.1001
+2026-03-30 20:15:59,988 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 20:15:59,989 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 20:15:59,989 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 20:15:59,989 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=7.560, lp=0.499 -> psd_err=1.6025, mean_err=0.2008
+2026-03-30 20:16:02,831 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 20:16:02,832 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 20:16:02,832 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 20:16:02,832 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=3.364, lp=0.782 -> psd_err=65.4274, mean_err=0.0053
+   G=5.975, lp=0.541 -> psd_err=2.4585, mean_err=0.2025
+   G=5.528, lp=0.538 -> psd_err=2.4819, mean_err=0.1999
+   G=3.206, lp=0.780 -> psd_err=62.9064, mean_err=0.0058
+     2 |       16 |      4 |  0.0693845660 |         ideal
+[gen 002] Pareto size=4, HV=17.887818
+2026-03-30 21:24:39,479 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 21:24:39,479 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 21:24:39,479 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 21:24:39,479 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 21:24:39,480 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=8.294, lp=0.040 -> psd_err=0.1266, mean_err=0.0726
+2026-03-30 22:32:52,911 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 22:32:52,912 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 22:32:52,912 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 22:32:52,912 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=8.319, lp=0.003 -> psd_err=0.1430, mean_err=0.0602
+2026-03-30 22:33:04,945 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 22:33:04,946 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 22:33:04,946 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 22:33:04,946 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=4.541, lp=0.770 -> psd_err=38.8709, mean_err=0.1139
+2026-03-30 22:33:07,043 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 22:33:07,044 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 22:33:07,044 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 22:33:07,044 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=3.206, lp=0.782 -> psd_err=66.2841, mean_err=0.0011
+2026-03-30 22:33:15,207 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 22:33:15,208 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 22:33:15,208 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 22:33:15,208 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+   G=3.119, lp=0.761 -> psd_err=35.9130, mean_err=0.1158
+   G=5.541, lp=0.104 -> psd_err=0.0050, mean_err=0.1317
+   G=6.776, lp=0.010 -> psd_err=0.1250, mean_err=0.0838
+   G=8.062, lp=0.409 -> psd_err=0.7968, mean_err=0.1881
+     3 |       24 |      8 |  0.0318592677 |         ideal
+[gen 003] Pareto size=8, HV=18.169273
+[callback] figura salvata: /g100_work/try26_marchett/lowfieldTVB/test_output_optim/img/pareto_gen_003.png
+2026-03-30 23:41:44,221 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 23:41:44,221 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 23:41:44,221 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 23:41:44,221 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+2026-03-30 23:41:44,222 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.

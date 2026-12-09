@@ -1,0 +1,15 @@
+ 
+ 
+ 
+ 
+ 
+==============================
+Job started: gio  2 apr 2026, 16.28.11, CEST
+Node: r520c04n02
+CPUs requested: 1
+==============================
+[init] ratio_exp=0.2653, norm_eeg_exp_mean=0.5159
+2026-04-02 16:29:24,531 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-04-02 16:29:24,550 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-04-02 16:29:24,550 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-04-02 16:29:24,550 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.

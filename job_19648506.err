@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 55, in <module>
+    con = connectivity.Connectivity.from_file(pathSC)
+                                              ^^^^^^
+NameError: name 'pathSC' is not defined. Did you mean: 'path_SC'?

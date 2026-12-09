@@ -1,0 +1,11 @@
+==============================
+Job started: ven 27 mar 2026, 16.45.54, CET
+Node: r515n017
+CPUs requested: 1
+==============================
+2026-03-27 16:46:02,910 - WARNING - tvb.simulator.common - psutil module not available: no warnings will be issued when a
+    simulation may require more memory than available
+==============================
+Job finished: ven 27 mar 2026, 16.46.29, CET
+Elapsed time: 35 seconds (0 min 35 sec)
+==============================

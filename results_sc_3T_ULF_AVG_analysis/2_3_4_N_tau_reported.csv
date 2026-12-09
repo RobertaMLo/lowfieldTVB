@@ -1,0 +1,6 @@
+tau,N_ULF,N_AVG,N_ULF >= N_AVG
+0.002,1152,2151,False
+0.01,664,1099,False
+0.05,298,372,False
+0.1,158,172,False
+0.2,74,56,True

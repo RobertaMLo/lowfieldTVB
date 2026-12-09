@@ -1,0 +1,2 @@
+,observed_partial_r,n_null,null_mean,null_min,null_max,rank_obs (1 = largest),p_empirical,min_possible_p
+"r(ULF, 3T | AVG, length) vs null",0.011603174589643862,9,0.04420127883958069,-0.04250632500004615,0.12911803549183887,8 / 10,0.8,0.1

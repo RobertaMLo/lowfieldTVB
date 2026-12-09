@@ -1,0 +1,4 @@
+usage: try_TVB_parallel.py [-h] --pathSC PATHSC --ngen NGEN --npop NPOP --ncpu
+                           NCPU --type_acquisition {hyper,3t,avg} --data DATA
+try_TVB_parallel.py: error: the following arguments are required: --ncpu, --type_acquisition, --data
+/var/spool/slurmd/job19684817/slurm_script: riga 28: --ncpu: comando non trovato

@@ -1,0 +1,31 @@
+==============================
+Job started: ven 27 mar 2026, 16.50.51, CET
+Node: r515n017
+CPUs requested: 1
+==============================
+2026-03-27 16:50:52,659 - WARNING - tvb.simulator.common - psutil module not available: no warnings will be issued when a
+    simulation may require more memory than available
+2026-03-27 16:50:55,836 - ERROR - tvb.basic.readers - Could not import tvb_data Python module for default data-set!
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/basic/readers.py", line 222, in try_get_absolute_path
+    module_import = importlib.import_module(relative_module)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cineca/prod/opt/compilers/python/3.11.7/gcc--10.2.0/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1140, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'tvb_data'
+2026-03-27 16:50:55,916 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-27 16:50:55,916 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-27 16:50:55,916 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-27 16:50:55,916 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+==============================
+Job finished: ven 27 mar 2026, 16.50.56, CET
+Elapsed time: 5 seconds (0 min 5 sec)
+==============================

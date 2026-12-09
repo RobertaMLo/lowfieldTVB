@@ -1,0 +1,11 @@
+,0
+SC,/g100_work/try26_marchett/lowfieldTVB/LOWFIELD_TVB/HC01/Connectome/SC_dir_hyper.zip
+dt_integrator,0.0625
+period_mon,4.0
+sim_len,317000
+noise_base,0.05
+EEG_data,/g100_work/try26_marchett/lowfieldTVB/LOWFIELD_TVB/HC01/EEG/HC01_WB.txt
+n_jobs,1
+model,JRPSP
+coupling,Sigmoidal(a=10.0)
+velocity,np.inf

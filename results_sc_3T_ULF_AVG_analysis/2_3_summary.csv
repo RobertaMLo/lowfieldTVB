@@ -1,0 +1,8 @@
+score,w/max,w/Σw,supports claim (w/max),supports claim (w/Σw)
+density ratio AVG/ULF,2.0820212376418894,2.0820212376418894,True,n.i.
+surplus percentile median (AVG),26.688357368976433,26.688357368976433,True,True
+surplus Σw share (AVG),0.035623942845244096,0.0356239428452441,–,–
+fraction w_ULF > w_AVG (shared),0.23195309637229755,0.26932942469769144,False,False
+median log10(w_ULF/w_AVG) (shared),-0.5641981196476564,-0.4940037297636124,False,False
+top-K median ratio ULF/AVG,0.15123434365770064,0.17776440999831528,False,n.i.
+τ*,0.8286427728546842,,True,n.i.

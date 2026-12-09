@@ -1,0 +1,9 @@
+ 
+ 
+ 
+ 
+ 
+/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/datatypes/surfaces.py:60: UserWarning: Geodesic distance module is unavailable; some functionality for surfaces will be unavailable.
+  warnings.warn(msg)
+/var/spool/slurmd/job19648335/slurm_script: riga 24:  5206 Ucciso                  python3 lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py
+slurmstepd: error: Detected 1 oom_kill event in StepId=19648335.batch. Some of the step tasks have been OOM Killed.

@@ -1,0 +1,8 @@
+,n_edges
+zero in 3T only,14
+zero in ULF only,1995
+zero in 3T & AVG,2
+zero in ULF & AVG,25
+zero in ULF & 3T,962
+zero in ULF & 3T & AVG,1913
+nonzero in all but no length,0

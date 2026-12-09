@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py", line 54, in <module>
+    con = connectivity.Connectivity.from_file(pathSC)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/datatypes/connectivity.py", line 737, in from_file
+    reader = ZipReader(source_full_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb/basic/readers.py", line 161, in __init__
+    self.zip_archive = zipfile.ZipFile(zip_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cineca/prod/opt/compilers/python/3.11.7/gcc--10.2.0/lib/python3.11/zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/g100_work/try26_marchett/mfm/lib/python3.11/site-packages/tvb_data/connectivity/./LOWFIELD_TVB/HC01/Connectome/SC_dir_hyper.zip'

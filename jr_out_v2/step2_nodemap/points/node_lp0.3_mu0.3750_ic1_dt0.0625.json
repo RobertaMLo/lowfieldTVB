@@ -1,0 +1,14 @@
+{
+ "kind": "node",
+ "lp": 0.3,
+ "mu": 0.375,
+ "ic": 1,
+ "dt": 0.0625,
+ "T_s": 20.0,
+ "T_an": 10.0,
+ "sim_wall_s": 13.3,
+ "status": "ok",
+ "amp_pp": 15.45138452764466,
+ "freq": 5.5,
+ "cls": "limit cycle"
+}

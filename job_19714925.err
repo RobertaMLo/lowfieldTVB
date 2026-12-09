@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 534, in <module>
+    main(args.pathSC, args.ngen, args.npop, args.ncpu, args.type_acquisition, args.data)
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 482, in main
+    problem = TVBOptimizationProblem(
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/g100_work/try26_marchett/lowfieldTVB/LFTVB_as_DADD_short.py", line 296, in __init__
+    alpha_psd_exp = band_psd_dict_exp["alpha"]["band_power"]
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'band_power'

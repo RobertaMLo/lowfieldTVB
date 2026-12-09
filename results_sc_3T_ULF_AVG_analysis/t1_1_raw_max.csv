@@ -1,0 +1,4 @@
+matrix,global_max,ratio_global_max_to_3T,edge_global_max,block_global_max,max cortex–cortex,max subcortical–subcortical,max cerebellum–cerebellum,max cortex–subcortical,max cortex–cerebellum,max subcortical–cerebellum
+3T,161500.0,1.0,Lingual_R – Calcarine_R,cortex–cortex,161500.0,95323.0,89504.0,75378.0,75.0,1271.0
+ULF,176500.0,1.0928792569659442,Occipital_Sup_L – Cuneus_L,cortex–cortex,176500.0,3219.0,35072.0,50765.0,1.0,0.0
+AVG,245584.44444444444,1.5206467148262814,Cuneus_R – Calcarine_R,cortex–cortex,245584.44444444444,53588.77777777778,36054.666666666664,55356.0,103.44444444444444,600.1111111111111

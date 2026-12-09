@@ -1,0 +1,8 @@
+,0
+SC,/g100_work/try26_marchett/lowfieldTVB/LOWFIELD_TVB/HC01/Connectome/SC_dir_hyper.zip
+dt_integrator,0.0625
+period_mon_avg,0.25
+period_mon_eeg,4.0
+sim_len,317000
+EEG_data,/g100_work/try26_marchett/lowfieldTVB/LOWFIELD_TVB/HC01/EEG/HC01_WB.txt
+n_jobs,8

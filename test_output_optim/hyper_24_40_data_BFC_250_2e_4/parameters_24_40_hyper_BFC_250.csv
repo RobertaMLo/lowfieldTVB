@@ -1,0 +1,16 @@
+,0
+SC,/g100_work/try26_marchett/lowfieldTVB/LOWFIELD_TVB/HC01/Connectome/SC_dir_hyper.zip
+dt_integrator,0.1
+period_mon_ms,4.0
+fsamp_Hz,250
+sim_len_ms,120000
+ttrans,50
+noise_base,5e-05
+EEG_data,/g100_work/try26_marchett/lowfieldTVB/LOWFIELD_TVB/HC01/EEG/HC01_WB.txt
+n_jobs,24
+model,JansenRit_standard_6eq
+coupling,Sigmoidal(a=10.0)
+velocity,np.inf
+SC_norm,weights / max(weights)
+psd_ratio,A/LF = alpha / (delta+theta)
+fc_method,BFC_envelope_correlation_Hipp2012

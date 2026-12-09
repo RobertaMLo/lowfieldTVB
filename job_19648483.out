@@ -1,0 +1,13 @@
+==============================
+Job started: lun 30 mar 2026, 12.16.16, CEST
+Node: r515n017
+CPUs requested: 1
+==============================
+2026-03-30 12:16:20,787 - WARNING - tvb.basic.readers - File 'average_orientations' not found in ZIP.
+2026-03-30 12:16:20,787 - WARNING - tvb.basic.readers - File 'cortical' not found in ZIP.
+2026-03-30 12:16:20,788 - WARNING - tvb.basic.readers - File 'hemispheres' not found in ZIP.
+2026-03-30 12:16:20,788 - WARNING - tvb.basic.readers - File 'areas' not found in ZIP.
+==============================
+Job finished: lun 30 mar 2026, 12.16.33, CEST
+Elapsed time: 17 seconds (0 min 17 sec)
+==============================

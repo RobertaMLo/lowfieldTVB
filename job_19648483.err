@@ -1,0 +1,2 @@
+/var/spool/slurmd/job19648483/slurm_script: riga 24:  7633 Ucciso                  python3 lf_TVB_JR_EEG_optimization_3_short_REALDATA_hyper.py
+slurmstepd: error: Detected 1 oom_kill event in StepId=19648483.batch. Some of the step tasks have been OOM Killed.
